@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:33:00+00:00",
+ "generated_at": "2026-12-16T19:34:49+00:00",
  "scanned": {
   "greenhouse:affirm": "2026-12-16T19:26:23+00:00",
   "greenhouse:agoda": "2026-12-16T19:26:23+00:00",
@@ -119,14 +119,15 @@
   "lever:zeta": "2026-12-16T19:26:23+00:00",
   "workable:zluri": "2026-12-16T19:26:23+00:00",
   "greenhouse:zscaler": "2026-12-16T19:26:23+00:00",
-  "workday:salesforce": "2026-12-16T19:32:43+00:00"
+  "workday:salesforce": "2026-12-16T19:32:43+00:00",
+  "workable:exotel": "2026-12-16T19:34:49+00:00"
  },
  "sources": [
   {
    "name": "Accenture (Song)",
    "ats": "workday",
    "ok": false,
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "error": "HTTP Error 429: Too Many Requests",
    "postings": 0,
    "matches": 0
   },
@@ -142,21 +143,13 @@
    "name": "Autodesk",
    "ats": "workday",
    "ok": false,
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "error": "HTTP Error 429: Too Many Requests",
    "postings": 0,
    "matches": 0
   },
   {
    "name": "Dell",
    "ats": "workday",
-   "ok": false,
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
-   "postings": 0,
-   "matches": 0
-  },
-  {
-   "name": "Exotel",
-   "ats": "workable",
    "ok": false,
    "error": "HTTP Error 429: Too Many Requests",
    "postings": 0,
@@ -166,7 +159,7 @@
    "name": "HP",
    "ats": "workday",
    "ok": false,
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "error": "HTTP Error 429: Too Many Requests",
    "postings": 0,
    "matches": 0
   },
@@ -174,7 +167,7 @@
    "name": "Intel",
    "ats": "workday",
    "ok": false,
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "error": "HTTP Error 429: Too Many Requests",
    "postings": 0,
    "matches": 0
   },
@@ -182,7 +175,7 @@
    "name": "Mastercard",
    "ats": "workday",
    "ok": false,
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "error": "HTTP Error 429: Too Many Requests",
    "postings": 0,
    "matches": 0
   },
@@ -190,7 +183,7 @@
    "name": "NVIDIA",
    "ats": "workday",
    "ok": false,
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "error": "HTTP Error 429: Too Many Requests",
    "postings": 0,
    "matches": 0
   },
@@ -198,7 +191,7 @@
    "name": "PayPal",
    "ats": "workday",
    "ok": false,
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "error": "HTTP Error 429: Too Many Requests",
    "postings": 0,
    "matches": 0
   },
@@ -206,7 +199,7 @@
    "name": "Target",
    "ats": "workday",
    "ok": false,
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "error": "HTTP Error 429: Too Many Requests",
    "postings": 0,
    "matches": 0
   },
@@ -214,7 +207,7 @@
    "name": "Walmart Global Tech",
    "ats": "workday",
    "ok": false,
-   "error": "HTTP Error 422: Unprocessable Entity",
+   "error": "HTTP Error 429: Too Many Requests",
    "postings": 0,
    "matches": 0
   },
@@ -222,7 +215,7 @@
    "name": "Wells Fargo",
    "ats": "workday",
    "ok": false,
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "error": "HTTP Error 429: Too Many Requests",
    "postings": 0,
    "matches": 0
   },
@@ -230,7 +223,7 @@
    "name": "Workday",
    "ats": "workday",
    "ok": false,
-   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "error": "HTTP Error 429: Too Many Requests",
    "postings": 0,
    "matches": 0
   },
@@ -504,6 +497,14 @@
    "ok": true,
    "error": "",
    "postings": 92,
+   "matches": 0
+  },
+  {
+   "name": "Exotel",
+   "ats": "workable",
+   "ok": true,
+   "error": "",
+   "postings": 0,
    "matches": 0
   },
   {
@@ -799,7 +800,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 341,
+   "postings": 340,
    "matches": 4
   },
   {
@@ -1200,7 +1201,7 @@
    "level": "unspecified",
    "posted_at": "2026-11-06T09:00:38+00:00",
    "first_seen": "2026-12-16T19:32:43+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   },
@@ -1216,7 +1217,7 @@
    "level": "unspecified",
    "posted_at": "2026-11-04T06:49:20.650Z",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   },
@@ -1232,7 +1233,7 @@
    "level": "senior",
    "posted_at": "2026-11-29T23:51:32-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   },
@@ -1248,7 +1249,7 @@
    "level": "lead",
    "posted_at": "2026-08-17T06:08:48+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   },
@@ -1264,7 +1265,7 @@
    "level": "senior",
    "posted_at": "2026-10-07T05:56:59+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   },
@@ -1280,7 +1281,7 @@
    "level": "lead",
    "posted_at": "2026-10-06T15:38:32+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   },
@@ -1296,7 +1297,7 @@
    "level": "senior",
    "posted_at": "2026-10-06T15:33:32+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   },
@@ -1312,7 +1313,7 @@
    "level": "unspecified",
    "posted_at": "2026-09-02T13:29:30-04:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   },
@@ -1328,7 +1329,7 @@
    "level": "senior",
    "posted_at": "2026-11-18T01:27:01-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   },
@@ -1344,7 +1345,7 @@
    "level": "senior",
    "posted_at": "2026-12-15T09:23:34-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   },
@@ -1360,7 +1361,7 @@
    "level": "staff",
    "posted_at": "2026-11-04T04:34:09-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   },
@@ -1376,7 +1377,7 @@
    "level": "staff",
    "posted_at": "2026-09-25T04:20:35-04:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   },
@@ -1392,7 +1393,7 @@
    "level": "unspecified",
    "posted_at": "2026-05-19T03:45:42.145+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   },
@@ -1408,7 +1409,7 @@
    "level": "principal",
    "posted_at": "2026-12-01T08:29:28-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   },
@@ -1424,7 +1425,7 @@
    "level": "mid",
    "posted_at": "2026-12-03T05:16:13-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   },
@@ -1440,11 +1441,11 @@
    "level": "senior",
    "posted_at": "2026-11-02T23:02:02-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:34:49+00:00",
    "active": true,
    "baseline": true
   }
  ],
- "last_scan_seconds": 21.2,
+ "last_scan_seconds": 13.5,
  "alert_errors": []
 }
