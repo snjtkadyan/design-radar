@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 import os
 import smtplib
+import urllib.error
 import urllib.parse
 import urllib.request
 from email.message import EmailMessage
@@ -25,7 +26,12 @@ def _line(j: dict) -> str:
 def _post(url: str, body: dict) -> None:
     req = urllib.request.Request(url, data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json"})
-    urllib.request.urlopen(req, timeout=20).read()
+    try:
+        urllib.request.urlopen(req, timeout=20).read()
+    except urllib.error.HTTPError as e:
+        # Give the service's reason (e.g. "chat not found"), never the URL: it holds the bot token.
+        detail = e.read().decode("utf-8", "replace")[:200]
+        raise RuntimeError(f"HTTP {e.code}: {detail}") from None
 
 
 def telegram(jobs: list[dict]) -> None:
@@ -64,6 +70,17 @@ def email(jobs: list[dict]) -> None:
         if os.getenv("SMTP_USER"):
             s.login(os.environ["SMTP_USER"], os.environ.get("SMTP_PASSWORD", ""))
         s.send_message(msg)
+
+
+def configured() -> list[str]:
+    on = []
+    if os.getenv("TELEGRAM_BOT_TOKEN") and os.getenv("TELEGRAM_CHAT_ID"):
+        on.append("telegram")
+    if os.getenv("WEBHOOK_URL"):
+        on.append("webhook")
+    if os.getenv("SMTP_HOST") and os.getenv("ALERT_EMAIL_TO"):
+        on.append("email")
+    return on
 
 
 def send(jobs: list[dict]) -> list[str]:

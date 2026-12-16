@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "*/5 * * * *"   # GitHub's fastest schedule; runs can lag a few minutes at busy times
   workflow_dispatch:
+    inputs:
+      test_alert:
+        description: "Send a test alert (checks your Telegram / webhook / email secrets)"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["config/**", "radar/**", "docs/*.html", "docs/*.css", "docs/*.js"]
@@ -33,6 +38,19 @@ jobs:
 
       - name: Test matching rules
         run: python -m unittest -q
+
+      - name: Send test alert
+        if: inputs.test_alert
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
+        run: python -m radar test-alert
 
       - name: Scan
         env:

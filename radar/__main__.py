@@ -4,6 +4,7 @@
     python -m radar watch [secs]    scan forever (default every 180 s) — for a laptop or VPS
     python -m radar check           test every company feed and report which ones answer
     python -m radar discover NAME…  find which careers system a company uses
+    python -m radar test-alert      send a sample alert to every configured channel
 """
 from __future__ import annotations
 
@@ -99,6 +100,24 @@ def discover(names: list[str]) -> None:
                   "(may use Workday or a custom site)")
 
 
+def test_alert() -> None:
+    channels = notify.configured()
+    if not channels:
+        sys.exit("No alert channel is configured. For Telegram, set the TELEGRAM_BOT_TOKEN and "
+                 "TELEGRAM_CHAT_ID secrets (Settings → Secrets and variables → Actions).")
+    sample = {"company": "Design Radar", "title": "Test alert: if you can read this, alerts work",
+              "location": "Bengaluru", "region": "bangalore", "workplace": "hybrid",
+              "url": "https://snjtkadyan.github.io/design-radar/"}
+    errors = notify.send([sample])
+    for e in errors:
+        print(f"FAILED  {e}", file=sys.stderr)
+    for c in channels:
+        if not any(e.startswith(c) for e in errors):
+            print(f"sent    {c}")
+    if errors:
+        sys.exit(1)
+
+
 def main(argv: list[str]) -> None:
     cmd = argv[0] if argv else "scan"
     if cmd == "scan":
@@ -115,6 +134,8 @@ def main(argv: list[str]) -> None:
         check()
     elif cmd == "discover":
         discover(argv[1:])
+    elif cmd == "test-alert":
+        test_alert()
     else:
         print(__doc__)
 

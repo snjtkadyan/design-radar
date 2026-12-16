@@ -45,15 +45,29 @@ The first scan of a company is a silent **baseline**: roles already open are lis
 2. **Settings → Pages → Source: GitHub Actions.**
 3. **Settings → Actions → General → Workflow permissions: Read and write.**
 4. Add alert secrets (**Settings → Secrets and variables → Actions**). All are optional:
-   - **Telegram (recommended, instant phone push):** message [@BotFather](https://t.me/BotFather), send `/newbot`,
-     and copy the token into `TELEGRAM_BOT_TOKEN`. Send your bot any message, then open
-     `https://api.telegram.org/bot<token>/getUpdates` and copy `chat.id` into `TELEGRAM_CHAT_ID`.
+   - **Telegram (recommended, instant phone push):** see [Telegram alerts](#telegram-alerts) below.
    - **Slack or Discord:** put an incoming webhook URL in `WEBHOOK_URL`.
    - **Email:** `SMTP_HOST=smtp.gmail.com`, `SMTP_PORT=587`, `SMTP_USER`, `SMTP_PASSWORD` (a Gmail app password), `ALERT_EMAIL_TO`.
 5. **Actions → Scan careers pages → Run workflow.** The board is published at https://snjtkadyan.github.io/design-radar/.
 
 GitHub Pages on a free account needs a **public** repo. The data is only public job postings, and your
 saved, applied and hidden marks stay in your browser.
+
+### Telegram alerts
+
+1. In Telegram, open **@BotFather**, send `/newbot`, and choose a name and a username ending in `bot`.
+   BotFather replies with a token like `123456789:AAF…`. Treat it like a password.
+2. Open your new bot (BotFather links it) and tap **Start**. A bot can't message you until you've messaged it.
+3. In a browser, open `https://api.telegram.org/bot<TOKEN>/getUpdates` (paste your token after `bot`).
+   Find `"chat":{"id":123456789` and copy that number. If the page shows `"result":[]`, send the bot
+   another message and reload.
+4. In the repo, open **Settings → Secrets and variables → Actions → New repository secret** and add:
+   `TELEGRAM_BOT_TOKEN` = the token, and `TELEGRAM_CHAT_ID` = the number.
+5. Open **Actions → Scan careers pages → Run workflow**, tick **Send test alert**, and run it.
+   A test message should arrive within a minute. If not, the "Send test alert" step's log
+   gives Telegram's reason, for example `chat not found` (redo step 2) or `Unauthorized` (wrong token).
+
+You then get one message per new role, with a link to the job on the company's careers page.
 
 ### Faster than every 5 minutes
 
@@ -72,6 +86,7 @@ python3 -m radar watch 120     # scan every 2 minutes, send Telegram alerts
 python3 -m radar scan                      # one scan
 python3 -m radar check                     # which feeds answer, and how many matches each has
 python3 -m radar discover "Razorpay" "Zepto"   # find a company's ATS feed so you can add it
+python3 -m radar test-alert                # send a sample alert to each configured channel
 python3 -m unittest                        # check the matching rules
 ```
 
