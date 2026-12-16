@@ -57,8 +57,10 @@ saved, applied and hidden marks stay in your browser.
 
 ### Faster than every 5 minutes
 
-GitHub's scheduler is free but can lag 5–15 minutes when busy. For near-real-time alerts,
-run the scanner on any always-on machine (a laptop, a Raspberry Pi, or a ₹400/month VPS):
+GitHub's scheduler is free but can lag 5–15 minutes when busy. Also, most Workday careers sites
+(Adobe, Walmart, PayPal, NVIDIA…) block GitHub's servers, so they are marked `"ci": false` and skipped there.
+For near-real-time alerts that also cover those companies, run the scanner on any always-on machine
+(a laptop, a Raspberry Pi, or a ₹400/month VPS):
 
 ```bash
 python3 -m radar watch 120     # scan every 2 minutes, send Telegram alerts

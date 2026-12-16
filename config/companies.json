@@ -1,19 +1,21 @@
 {
- "_comment": "Careers feeds to watch. 'python -m radar discover <Company>' finds new ones; 'python -m radar check' tests them. Set \"enabled\": false to pause one.",
+ "_comment": "Careers feeds to watch. 'python -m radar discover <Company>' finds new ones; 'python -m radar check' tests them. Set \"enabled\": false to pause one. \"ci\": false = skip on GitHub Actions (these Workday sites block GitHub's servers) but scan from your own computer with 'python -m radar watch'.",
  "companies": [
   {
    "name": "Accenture (Song)",
    "ats": "workday",
    "slug": "accenture",
    "host": "accenture.wd103.myworkdayjobs.com",
-   "site": "AccentureCareers"
+   "site": "AccentureCareers",
+   "ci": false
   },
   {
    "name": "Adobe",
    "ats": "workday",
    "slug": "adobe",
    "host": "adobe.wd5.myworkdayjobs.com",
-   "site": "external_experienced"
+   "site": "external_experienced",
+   "ci": false
   },
   {
    "name": "Affirm",
@@ -75,7 +77,8 @@
    "ats": "workday",
    "slug": "autodesk",
    "host": "autodesk.wd1.myworkdayjobs.com",
-   "site": "Ext"
+   "site": "Ext",
+   "ci": false
   },
   {
    "name": "Bosch",
@@ -157,7 +160,8 @@
    "ats": "workday",
    "slug": "dell",
    "host": "dell.wd1.myworkdayjobs.com",
-   "site": "External"
+   "site": "External",
+   "ci": false
   },
   {
    "name": "DevRev",
@@ -294,7 +298,8 @@
    "ats": "workday",
    "slug": "hp",
    "host": "hp.wd5.myworkdayjobs.com",
-   "site": "ExternalCareerSite"
+   "site": "ExternalCareerSite",
+   "ci": false
   },
   {
    "name": "HubSpot",
@@ -316,7 +321,8 @@
    "ats": "workday",
    "slug": "intel",
    "host": "intel.wd1.myworkdayjobs.com",
-   "site": "External"
+   "site": "External",
+   "ci": false
   },
   {
    "name": "Intercom",
@@ -358,7 +364,8 @@
    "ats": "workday",
    "slug": "mastercard",
    "host": "mastercard.wd1.myworkdayjobs.com",
-   "site": "CorporateCareers"
+   "site": "CorporateCareers",
+   "ci": false
   },
   {
    "name": "Meesho",
@@ -405,7 +412,8 @@
    "ats": "workday",
    "slug": "nvidia",
    "host": "nvidia.wd5.myworkdayjobs.com",
-   "site": "NVIDIAExternalCareerSite"
+   "site": "NVIDIAExternalCareerSite",
+   "ci": false
   },
   {
    "name": "Observe.AI",
@@ -432,7 +440,8 @@
    "ats": "workday",
    "slug": "paypal",
    "host": "paypal.wd1.myworkdayjobs.com",
-   "site": "jobs"
+   "site": "jobs",
+   "ci": false
   },
   {
    "name": "Paytm",
@@ -591,7 +600,8 @@
    "ats": "workday",
    "slug": "target",
    "host": "target.wd5.myworkdayjobs.com",
-   "site": "targetcareers"
+   "site": "targetcareers",
+   "ci": false
   },
   {
    "name": "Tekion",
@@ -633,7 +643,8 @@
    "ats": "workday",
    "slug": "walmart",
    "host": "walmart.wd5.myworkdayjobs.com",
-   "site": "WalmartExternal"
+   "site": "WalmartExternal",
+   "ci": false
   },
   {
    "name": "Webflow",
@@ -645,7 +656,8 @@
    "ats": "workday",
    "slug": "wf",
    "host": "wf.wd1.myworkdayjobs.com",
-   "site": "WellsFargoJobs"
+   "site": "WellsFargoJobs",
+   "ci": false
   },
   {
    "name": "Western Digital",
@@ -667,7 +679,8 @@
    "ats": "workday",
    "slug": "workday",
    "host": "workday.wd5.myworkdayjobs.com",
-   "site": "Workday"
+   "site": "Workday",
+   "ci": false
   },
   {
    "name": "Writer",

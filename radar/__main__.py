@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 import time
@@ -20,7 +21,9 @@ COMPANIES = Path(__file__).resolve().parent.parent / "config" / "companies.json"
 
 
 def companies() -> list[dict]:
-    return [c for c in json.loads(COMPANIES.read_text())["companies"] if c.get("enabled", True)]
+    on_ci = bool(os.getenv("GITHUB_ACTIONS"))
+    return [c for c in json.loads(COMPANIES.read_text())["companies"]
+            if c.get("enabled", True) and not (on_ci and c.get("ci") is False)]
 
 
 def _scan_one(c: dict) -> tuple[dict, list[dict], int, str]:
