@@ -1,0 +1,698 @@
+{
+ "_comment": "Careers feeds to watch. 'python -m radar discover <Company>' finds new ones; 'python -m radar check' tests them. Set \"enabled\": false to pause one.",
+ "companies": [
+  {
+   "name": "Accenture (Song)",
+   "ats": "workday",
+   "slug": "accenture",
+   "host": "accenture.wd103.myworkdayjobs.com",
+   "site": "AccentureCareers"
+  },
+  {
+   "name": "Adobe",
+   "ats": "workday",
+   "slug": "adobe",
+   "host": "adobe.wd5.myworkdayjobs.com",
+   "site": "external_experienced"
+  },
+  {
+   "name": "Affirm",
+   "ats": "greenhouse",
+   "slug": "affirm"
+  },
+  {
+   "name": "Agoda",
+   "ats": "greenhouse",
+   "slug": "agoda"
+  },
+  {
+   "name": "Airbnb",
+   "ats": "greenhouse",
+   "slug": "airbnb"
+  },
+  {
+   "name": "Airtable",
+   "ats": "greenhouse",
+   "slug": "airtable"
+  },
+  {
+   "name": "Airwallex",
+   "ats": "ashby",
+   "slug": "airwallex"
+  },
+  {
+   "name": "Algolia",
+   "ats": "greenhouse",
+   "slug": "algolia"
+  },
+  {
+   "name": "Amplitude",
+   "ats": "ashby",
+   "slug": "amplitude"
+  },
+  {
+   "name": "Anthropic",
+   "ats": "greenhouse",
+   "slug": "anthropic"
+  },
+  {
+   "name": "Asana",
+   "ats": "greenhouse",
+   "slug": "asana"
+  },
+  {
+   "name": "Atlan",
+   "ats": "ashby",
+   "slug": "atlan"
+  },
+  {
+   "name": "Attio",
+   "ats": "ashby",
+   "slug": "attio"
+  },
+  {
+   "name": "Autodesk",
+   "ats": "workday",
+   "slug": "autodesk",
+   "host": "autodesk.wd1.myworkdayjobs.com",
+   "site": "Ext"
+  },
+  {
+   "name": "Bosch",
+   "ats": "smartrecruiters",
+   "slug": "BoschGroup"
+  },
+  {
+   "name": "Brex",
+   "ats": "greenhouse",
+   "slug": "brex"
+  },
+  {
+   "name": "Calendly",
+   "ats": "greenhouse",
+   "slug": "calendly"
+  },
+  {
+   "name": "Canonical",
+   "ats": "greenhouse",
+   "slug": "canonical"
+  },
+  {
+   "name": "Celonis",
+   "ats": "greenhouse",
+   "slug": "celonis"
+  },
+  {
+   "name": "Chime",
+   "ats": "greenhouse",
+   "slug": "chime"
+  },
+  {
+   "name": "Clay",
+   "ats": "ashby",
+   "slug": "claylabs"
+  },
+  {
+   "name": "Cloudflare",
+   "ats": "greenhouse",
+   "slug": "cloudflare"
+  },
+  {
+   "name": "Coinbase",
+   "ats": "greenhouse",
+   "slug": "coinbase"
+  },
+  {
+   "name": "Composio",
+   "ats": "ashby",
+   "slug": "composio"
+  },
+  {
+   "name": "Contentsquare",
+   "ats": "lever",
+   "slug": "contentsquare"
+  },
+  {
+   "name": "CRED",
+   "ats": "lever",
+   "slug": "cred"
+  },
+  {
+   "name": "Databricks",
+   "ats": "greenhouse",
+   "slug": "databricks"
+  },
+  {
+   "name": "Datadog",
+   "ats": "greenhouse",
+   "slug": "datadog"
+  },
+  {
+   "name": "Deel",
+   "ats": "ashby",
+   "slug": "deel"
+  },
+  {
+   "name": "Dell",
+   "ats": "workday",
+   "slug": "dell",
+   "host": "dell.wd1.myworkdayjobs.com",
+   "site": "External"
+  },
+  {
+   "name": "DevRev",
+   "ats": "greenhouse",
+   "slug": "devrev"
+  },
+  {
+   "name": "Discord",
+   "ats": "greenhouse",
+   "slug": "discord"
+  },
+  {
+   "name": "Docker",
+   "ats": "ashby",
+   "slug": "docker"
+  },
+  {
+   "name": "Dropbox",
+   "ats": "greenhouse",
+   "slug": "dropbox"
+  },
+  {
+   "name": "Druva",
+   "ats": "greenhouse",
+   "slug": "druva"
+  },
+  {
+   "name": "Duolingo",
+   "ats": "greenhouse",
+   "slug": "duolingo"
+  },
+  {
+   "name": "Elastic",
+   "ats": "greenhouse",
+   "slug": "elastic"
+  },
+  {
+   "name": "ElevenLabs",
+   "ats": "ashby",
+   "slug": "elevenlabs"
+  },
+  {
+   "name": "Exotel",
+   "ats": "workable",
+   "slug": "exotel"
+  },
+  {
+   "name": "FamPay",
+   "ats": "lever",
+   "slug": "fampay"
+  },
+  {
+   "name": "Fi Money",
+   "ats": "lever",
+   "slug": "fi"
+  },
+  {
+   "name": "Figma",
+   "ats": "greenhouse",
+   "slug": "figma"
+  },
+  {
+   "name": "Fivetran",
+   "ats": "greenhouse",
+   "slug": "fivetran"
+  },
+  {
+   "name": "Freshworks",
+   "ats": "smartrecruiters",
+   "slug": "Freshworks"
+  },
+  {
+   "name": "GitLab",
+   "ats": "greenhouse",
+   "slug": "gitlab"
+  },
+  {
+   "name": "Glance",
+   "ats": "greenhouse",
+   "slug": "glance"
+  },
+  {
+   "name": "Gong",
+   "ats": "greenhouse",
+   "slug": "gongio"
+  },
+  {
+   "name": "Grafana Labs",
+   "ats": "greenhouse",
+   "slug": "grafanalabs"
+  },
+  {
+   "name": "Groww",
+   "ats": "greenhouse",
+   "slug": "groww"
+  },
+  {
+   "name": "Gusto",
+   "ats": "greenhouse",
+   "slug": "gusto"
+  },
+  {
+   "name": "HackerRank",
+   "ats": "greenhouse",
+   "slug": "hackerrank"
+  },
+  {
+   "name": "Harness",
+   "ats": "greenhouse",
+   "slug": "harnessinc"
+  },
+  {
+   "name": "Harvey",
+   "ats": "ashby",
+   "slug": "harvey"
+  },
+  {
+   "name": "Hevo Data",
+   "ats": "lever",
+   "slug": "hevodata"
+  },
+  {
+   "name": "Hex",
+   "ats": "ashby",
+   "slug": "hex"
+  },
+  {
+   "name": "HighLevel",
+   "ats": "lever",
+   "slug": "gohighlevel"
+  },
+  {
+   "name": "HP",
+   "ats": "workday",
+   "slug": "hp",
+   "host": "hp.wd5.myworkdayjobs.com",
+   "site": "ExternalCareerSite"
+  },
+  {
+   "name": "HubSpot",
+   "ats": "greenhouse",
+   "slug": "hubspotjobs"
+  },
+  {
+   "name": "InMobi",
+   "ats": "greenhouse",
+   "slug": "inmobi"
+  },
+  {
+   "name": "Instacart",
+   "ats": "greenhouse",
+   "slug": "instacart"
+  },
+  {
+   "name": "Intel",
+   "ats": "workday",
+   "slug": "intel",
+   "host": "intel.wd1.myworkdayjobs.com",
+   "site": "External"
+  },
+  {
+   "name": "Intercom",
+   "ats": "greenhouse",
+   "slug": "intercom"
+  },
+  {
+   "name": "Kissflow",
+   "ats": "workable",
+   "slug": "kissflow"
+  },
+  {
+   "name": "Klaviyo",
+   "ats": "greenhouse",
+   "slug": "klaviyo"
+  },
+  {
+   "name": "Linear",
+   "ats": "ashby",
+   "slug": "linear"
+  },
+  {
+   "name": "Loom",
+   "ats": "ashby",
+   "slug": "loom"
+  },
+  {
+   "name": "Lovable",
+   "ats": "ashby",
+   "slug": "lovable"
+  },
+  {
+   "name": "Lyft",
+   "ats": "greenhouse",
+   "slug": "lyft"
+  },
+  {
+   "name": "Mastercard",
+   "ats": "workday",
+   "slug": "mastercard",
+   "host": "mastercard.wd1.myworkdayjobs.com",
+   "site": "CorporateCareers"
+  },
+  {
+   "name": "Meesho",
+   "ats": "lever",
+   "slug": "meesho"
+  },
+  {
+   "name": "Mercury",
+   "ats": "ashby",
+   "slug": "mercury"
+  },
+  {
+   "name": "Mindtickle",
+   "ats": "lever",
+   "slug": "mindtickle"
+  },
+  {
+   "name": "Miro",
+   "ats": "ashby",
+   "slug": "miro"
+  },
+  {
+   "name": "Mixpanel",
+   "ats": "greenhouse",
+   "slug": "mixpanel"
+  },
+  {
+   "name": "Modal",
+   "ats": "ashby",
+   "slug": "modal"
+  },
+  {
+   "name": "MongoDB",
+   "ats": "greenhouse",
+   "slug": "mongodb"
+  },
+  {
+   "name": "Notion",
+   "ats": "ashby",
+   "slug": "notion"
+  },
+  {
+   "name": "NVIDIA",
+   "ats": "workday",
+   "slug": "nvidia",
+   "host": "nvidia.wd5.myworkdayjobs.com",
+   "site": "NVIDIAExternalCareerSite"
+  },
+  {
+   "name": "Observe.AI",
+   "ats": "greenhouse",
+   "slug": "observeai"
+  },
+  {
+   "name": "Okta",
+   "ats": "greenhouse",
+   "slug": "okta"
+  },
+  {
+   "name": "OpenAI",
+   "ats": "ashby",
+   "slug": "openai"
+  },
+  {
+   "name": "Palantir",
+   "ats": "lever",
+   "slug": "palantir"
+  },
+  {
+   "name": "PayPal",
+   "ats": "workday",
+   "slug": "paypal",
+   "host": "paypal.wd1.myworkdayjobs.com",
+   "site": "jobs"
+  },
+  {
+   "name": "Paytm",
+   "ats": "lever",
+   "slug": "paytm"
+  },
+  {
+   "name": "Perplexity",
+   "ats": "ashby",
+   "slug": "perplexity"
+  },
+  {
+   "name": "Pinterest",
+   "ats": "greenhouse",
+   "slug": "pinterest"
+  },
+  {
+   "name": "Plaid",
+   "ats": "ashby",
+   "slug": "plaid"
+  },
+  {
+   "name": "Plane",
+   "ats": "ashby",
+   "slug": "plane"
+  },
+  {
+   "name": "Pocket FM",
+   "ats": "lever",
+   "slug": "pocketfm"
+  },
+  {
+   "name": "PostHog",
+   "ats": "ashby",
+   "slug": "posthog"
+  },
+  {
+   "name": "Pylon",
+   "ats": "ashby",
+   "slug": "pylon"
+  },
+  {
+   "name": "Ramp",
+   "ats": "ashby",
+   "slug": "ramp"
+  },
+  {
+   "name": "Raycast",
+   "ats": "ashby",
+   "slug": "raycast"
+  },
+  {
+   "name": "Razorpay",
+   "ats": "greenhouse",
+   "slug": "razorpaysoftwareprivatelimited"
+  },
+  {
+   "name": "Reddit",
+   "ats": "greenhouse",
+   "slug": "reddit"
+  },
+  {
+   "name": "Remote.com",
+   "ats": "greenhouse",
+   "slug": "remotecom"
+  },
+  {
+   "name": "Replit",
+   "ats": "ashby",
+   "slug": "replit"
+  },
+  {
+   "name": "Robinhood",
+   "ats": "greenhouse",
+   "slug": "robinhood"
+  },
+  {
+   "name": "Rubrik",
+   "ats": "greenhouse",
+   "slug": "rubrik"
+  },
+  {
+   "name": "Runway",
+   "ats": "ashby",
+   "slug": "runway"
+  },
+  {
+   "name": "Salesforce",
+   "ats": "workday",
+   "slug": "salesforce",
+   "host": "salesforce.wd12.myworkdayjobs.com",
+   "site": "External_Career_Site"
+  },
+  {
+   "name": "Samsara",
+   "ats": "greenhouse",
+   "slug": "samsara"
+  },
+  {
+   "name": "Sarvam AI",
+   "ats": "ashby",
+   "slug": "sarvam"
+  },
+  {
+   "name": "Sentry",
+   "ats": "ashby",
+   "slug": "sentry"
+  },
+  {
+   "name": "Sigmoid",
+   "ats": "greenhouse",
+   "slug": "sigmoid"
+  },
+  {
+   "name": "Smartsheet",
+   "ats": "greenhouse",
+   "slug": "smartsheet"
+  },
+  {
+   "name": "SoFi",
+   "ats": "greenhouse",
+   "slug": "sofi"
+  },
+  {
+   "name": "SpotDraft",
+   "ats": "ashby",
+   "slug": "spotdraft"
+  },
+  {
+   "name": "Spotify",
+   "ats": "lever",
+   "slug": "spotify"
+  },
+  {
+   "name": "Squarespace",
+   "ats": "greenhouse",
+   "slug": "squarespace"
+  },
+  {
+   "name": "Stripe",
+   "ats": "greenhouse",
+   "slug": "stripe"
+  },
+  {
+   "name": "Supabase",
+   "ats": "ashby",
+   "slug": "supabase"
+  },
+  {
+   "name": "Synthesia",
+   "ats": "ashby",
+   "slug": "synthesia"
+  },
+  {
+   "name": "Target",
+   "ats": "workday",
+   "slug": "target",
+   "host": "target.wd5.myworkdayjobs.com",
+   "site": "targetcareers"
+  },
+  {
+   "name": "Tekion",
+   "ats": "ashby",
+   "slug": "tekion"
+  },
+  {
+   "name": "Toast",
+   "ats": "greenhouse",
+   "slug": "toast"
+  },
+  {
+   "name": "Toptal",
+   "ats": "lever",
+   "slug": "toptal"
+  },
+  {
+   "name": "Twilio",
+   "ats": "greenhouse",
+   "slug": "twilio"
+  },
+  {
+   "name": "Typeform",
+   "ats": "greenhouse",
+   "slug": "typeform"
+  },
+  {
+   "name": "Ubisoft",
+   "ats": "smartrecruiters",
+   "slug": "Ubisoft2"
+  },
+  {
+   "name": "Vercel",
+   "ats": "ashby",
+   "slug": "vercel"
+  },
+  {
+   "name": "Walmart Global Tech",
+   "ats": "workday",
+   "slug": "walmart",
+   "host": "walmart.wd5.myworkdayjobs.com",
+   "site": "WalmartExternal"
+  },
+  {
+   "name": "Webflow",
+   "ats": "greenhouse",
+   "slug": "webflow"
+  },
+  {
+   "name": "Wells Fargo",
+   "ats": "workday",
+   "slug": "wf",
+   "host": "wf.wd1.myworkdayjobs.com",
+   "site": "WellsFargoJobs"
+  },
+  {
+   "name": "Western Digital",
+   "ats": "smartrecruiters",
+   "slug": "WesternDigital"
+  },
+  {
+   "name": "Wingify",
+   "ats": "workable",
+   "slug": "wingify"
+  },
+  {
+   "name": "Wise",
+   "ats": "greenhouse",
+   "slug": "wise"
+  },
+  {
+   "name": "Workday",
+   "ats": "workday",
+   "slug": "workday",
+   "host": "workday.wd5.myworkdayjobs.com",
+   "site": "Workday"
+  },
+  {
+   "name": "Writer",
+   "ats": "ashby",
+   "slug": "writer"
+  },
+  {
+   "name": "Zapier",
+   "ats": "ashby",
+   "slug": "zapier"
+  },
+  {
+   "name": "Zeta",
+   "ats": "lever",
+   "slug": "zeta"
+  },
+  {
+   "name": "Zluri",
+   "ats": "workable",
+   "slug": "zluri"
+  },
+  {
+   "name": "Zscaler",
+   "ats": "greenhouse",
+   "slug": "zscaler"
+  }
+ ]
+}

@@ -1,0 +1,1450 @@
+{
+ "generated_at": "2026-12-16T19:33:00+00:00",
+ "scanned": {
+  "greenhouse:affirm": "2026-12-16T19:26:23+00:00",
+  "greenhouse:agoda": "2026-12-16T19:26:23+00:00",
+  "greenhouse:airbnb": "2026-12-16T19:26:23+00:00",
+  "greenhouse:airtable": "2026-12-16T19:26:23+00:00",
+  "ashby:airwallex": "2026-12-16T19:26:23+00:00",
+  "greenhouse:algolia": "2026-12-16T19:26:23+00:00",
+  "ashby:amplitude": "2026-12-16T19:26:23+00:00",
+  "greenhouse:anthropic": "2026-12-16T19:26:23+00:00",
+  "greenhouse:asana": "2026-12-16T19:26:23+00:00",
+  "ashby:atlan": "2026-12-16T19:26:23+00:00",
+  "ashby:attio": "2026-12-16T19:26:23+00:00",
+  "smartrecruiters:BoschGroup": "2026-12-16T19:26:23+00:00",
+  "greenhouse:brex": "2026-12-16T19:26:23+00:00",
+  "greenhouse:calendly": "2026-12-16T19:26:23+00:00",
+  "greenhouse:canonical": "2026-12-16T19:26:23+00:00",
+  "greenhouse:celonis": "2026-12-16T19:26:23+00:00",
+  "greenhouse:chime": "2026-12-16T19:26:23+00:00",
+  "ashby:claylabs": "2026-12-16T19:26:23+00:00",
+  "greenhouse:cloudflare": "2026-12-16T19:26:23+00:00",
+  "greenhouse:coinbase": "2026-12-16T19:26:23+00:00",
+  "ashby:composio": "2026-12-16T19:26:23+00:00",
+  "lever:contentsquare": "2026-12-16T19:26:23+00:00",
+  "lever:cred": "2026-12-16T19:26:23+00:00",
+  "greenhouse:databricks": "2026-12-16T19:26:23+00:00",
+  "greenhouse:datadog": "2026-12-16T19:26:23+00:00",
+  "ashby:deel": "2026-12-16T19:26:23+00:00",
+  "greenhouse:devrev": "2026-12-16T19:26:23+00:00",
+  "greenhouse:discord": "2026-12-16T19:26:23+00:00",
+  "ashby:docker": "2026-12-16T19:26:23+00:00",
+  "greenhouse:dropbox": "2026-12-16T19:26:23+00:00",
+  "greenhouse:druva": "2026-12-16T19:26:23+00:00",
+  "greenhouse:duolingo": "2026-12-16T19:26:23+00:00",
+  "greenhouse:elastic": "2026-12-16T19:26:23+00:00",
+  "ashby:elevenlabs": "2026-12-16T19:26:23+00:00",
+  "lever:fampay": "2026-12-16T19:26:23+00:00",
+  "lever:fi": "2026-12-16T19:26:23+00:00",
+  "greenhouse:figma": "2026-12-16T19:26:23+00:00",
+  "greenhouse:fivetran": "2026-12-16T19:26:23+00:00",
+  "smartrecruiters:Freshworks": "2026-12-16T19:26:23+00:00",
+  "greenhouse:gitlab": "2026-12-16T19:26:23+00:00",
+  "greenhouse:glance": "2026-12-16T19:26:23+00:00",
+  "greenhouse:gongio": "2026-12-16T19:26:23+00:00",
+  "greenhouse:grafanalabs": "2026-12-16T19:26:23+00:00",
+  "greenhouse:groww": "2026-12-16T19:26:23+00:00",
+  "greenhouse:gusto": "2026-12-16T19:26:23+00:00",
+  "greenhouse:hackerrank": "2026-12-16T19:26:23+00:00",
+  "greenhouse:harnessinc": "2026-12-16T19:26:23+00:00",
+  "ashby:harvey": "2026-12-16T19:26:23+00:00",
+  "lever:hevodata": "2026-12-16T19:26:23+00:00",
+  "ashby:hex": "2026-12-16T19:26:23+00:00",
+  "lever:gohighlevel": "2026-12-16T19:26:23+00:00",
+  "greenhouse:hubspotjobs": "2026-12-16T19:26:23+00:00",
+  "greenhouse:inmobi": "2026-12-16T19:26:23+00:00",
+  "greenhouse:instacart": "2026-12-16T19:26:23+00:00",
+  "greenhouse:intercom": "2026-12-16T19:26:23+00:00",
+  "workable:kissflow": "2026-12-16T19:26:23+00:00",
+  "greenhouse:klaviyo": "2026-12-16T19:26:23+00:00",
+  "ashby:linear": "2026-12-16T19:26:23+00:00",
+  "ashby:loom": "2026-12-16T19:26:23+00:00",
+  "ashby:lovable": "2026-12-16T19:26:23+00:00",
+  "greenhouse:lyft": "2026-12-16T19:26:23+00:00",
+  "lever:meesho": "2026-12-16T19:26:23+00:00",
+  "ashby:mercury": "2026-12-16T19:26:23+00:00",
+  "lever:mindtickle": "2026-12-16T19:26:23+00:00",
+  "ashby:miro": "2026-12-16T19:26:23+00:00",
+  "greenhouse:mixpanel": "2026-12-16T19:26:23+00:00",
+  "ashby:modal": "2026-12-16T19:26:23+00:00",
+  "greenhouse:mongodb": "2026-12-16T19:26:23+00:00",
+  "ashby:notion": "2026-12-16T19:26:23+00:00",
+  "greenhouse:observeai": "2026-12-16T19:26:23+00:00",
+  "greenhouse:okta": "2026-12-16T19:26:23+00:00",
+  "ashby:openai": "2026-12-16T19:26:23+00:00",
+  "lever:palantir": "2026-12-16T19:26:23+00:00",
+  "lever:paytm": "2026-12-16T19:26:23+00:00",
+  "ashby:perplexity": "2026-12-16T19:26:23+00:00",
+  "greenhouse:pinterest": "2026-12-16T19:26:23+00:00",
+  "ashby:plaid": "2026-12-16T19:26:23+00:00",
+  "ashby:plane": "2026-12-16T19:26:23+00:00",
+  "lever:pocketfm": "2026-12-16T19:26:23+00:00",
+  "ashby:posthog": "2026-12-16T19:26:23+00:00",
+  "ashby:pylon": "2026-12-16T19:26:23+00:00",
+  "ashby:ramp": "2026-12-16T19:26:23+00:00",
+  "ashby:raycast": "2026-12-16T19:26:23+00:00",
+  "greenhouse:razorpaysoftwareprivatelimited": "2026-12-16T19:26:23+00:00",
+  "greenhouse:reddit": "2026-12-16T19:26:23+00:00",
+  "greenhouse:remotecom": "2026-12-16T19:26:23+00:00",
+  "ashby:replit": "2026-12-16T19:26:23+00:00",
+  "greenhouse:robinhood": "2026-12-16T19:26:23+00:00",
+  "greenhouse:rubrik": "2026-12-16T19:26:23+00:00",
+  "ashby:runway": "2026-12-16T19:26:23+00:00",
+  "greenhouse:samsara": "2026-12-16T19:26:23+00:00",
+  "ashby:sarvam": "2026-12-16T19:26:23+00:00",
+  "ashby:sentry": "2026-12-16T19:26:23+00:00",
+  "greenhouse:sigmoid": "2026-12-16T19:26:23+00:00",
+  "greenhouse:smartsheet": "2026-12-16T19:26:23+00:00",
+  "greenhouse:sofi": "2026-12-16T19:26:23+00:00",
+  "ashby:spotdraft": "2026-12-16T19:26:23+00:00",
+  "lever:spotify": "2026-12-16T19:26:23+00:00",
+  "greenhouse:squarespace": "2026-12-16T19:26:23+00:00",
+  "greenhouse:stripe": "2026-12-16T19:26:23+00:00",
+  "ashby:supabase": "2026-12-16T19:26:23+00:00",
+  "ashby:synthesia": "2026-12-16T19:26:23+00:00",
+  "ashby:tekion": "2026-12-16T19:26:23+00:00",
+  "greenhouse:toast": "2026-12-16T19:26:23+00:00",
+  "lever:toptal": "2026-12-16T19:26:23+00:00",
+  "greenhouse:twilio": "2026-12-16T19:26:23+00:00",
+  "greenhouse:typeform": "2026-12-16T19:26:23+00:00",
+  "smartrecruiters:Ubisoft2": "2026-12-16T19:26:23+00:00",
+  "ashby:vercel": "2026-12-16T19:26:23+00:00",
+  "greenhouse:webflow": "2026-12-16T19:26:23+00:00",
+  "smartrecruiters:WesternDigital": "2026-12-16T19:26:23+00:00",
+  "workable:wingify": "2026-12-16T19:26:23+00:00",
+  "greenhouse:wise": "2026-12-16T19:26:23+00:00",
+  "ashby:writer": "2026-12-16T19:26:23+00:00",
+  "ashby:zapier": "2026-12-16T19:26:23+00:00",
+  "lever:zeta": "2026-12-16T19:26:23+00:00",
+  "workable:zluri": "2026-12-16T19:26:23+00:00",
+  "greenhouse:zscaler": "2026-12-16T19:26:23+00:00",
+  "workday:salesforce": "2026-12-16T19:32:43+00:00"
+ },
+ "sources": [
+  {
+   "name": "Accenture (Song)",
+   "ats": "workday",
+   "ok": false,
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Adobe",
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Autodesk",
+   "ats": "workday",
+   "ok": false,
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Dell",
+   "ats": "workday",
+   "ok": false,
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Exotel",
+   "ats": "workable",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "HP",
+   "ats": "workday",
+   "ok": false,
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Intel",
+   "ats": "workday",
+   "ok": false,
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Mastercard",
+   "ats": "workday",
+   "ok": false,
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "NVIDIA",
+   "ats": "workday",
+   "ok": false,
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "PayPal",
+   "ats": "workday",
+   "ok": false,
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Target",
+   "ats": "workday",
+   "ok": false,
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Walmart Global Tech",
+   "ats": "workday",
+   "ok": false,
+   "error": "HTTP Error 422: Unprocessable Entity",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Wells Fargo",
+   "ats": "workday",
+   "ok": false,
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Workday",
+   "ats": "workday",
+   "ok": false,
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Affirm",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 218,
+   "matches": 0
+  },
+  {
+   "name": "Agoda",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 308,
+   "matches": 0
+  },
+  {
+   "name": "Airbnb",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 175,
+   "matches": 0
+  },
+  {
+   "name": "Airtable",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 11,
+   "matches": 0
+  },
+  {
+   "name": "Airwallex",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 529,
+   "matches": 0
+  },
+  {
+   "name": "Algolia",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 21,
+   "matches": 0
+  },
+  {
+   "name": "Amplitude",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 50,
+   "matches": 0
+  },
+  {
+   "name": "Anthropic",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 718,
+   "matches": 0
+  },
+  {
+   "name": "Asana",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 119,
+   "matches": 0
+  },
+  {
+   "name": "Atlan",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 9,
+   "matches": 0
+  },
+  {
+   "name": "Attio",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 24,
+   "matches": 0
+  },
+  {
+   "name": "Bosch",
+   "ats": "smartrecruiters",
+   "ok": true,
+   "error": "",
+   "postings": 1000,
+   "matches": 1
+  },
+  {
+   "name": "Brex",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 272,
+   "matches": 0
+  },
+  {
+   "name": "Calendly",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 2,
+   "matches": 0
+  },
+  {
+   "name": "Canonical",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 320,
+   "matches": 0
+  },
+  {
+   "name": "Celonis",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 248,
+   "matches": 0
+  },
+  {
+   "name": "Chime",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 77,
+   "matches": 0
+  },
+  {
+   "name": "Clay",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 55,
+   "matches": 0
+  },
+  {
+   "name": "Cloudflare",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 556,
+   "matches": 0
+  },
+  {
+   "name": "Coinbase",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 224,
+   "matches": 0
+  },
+  {
+   "name": "Composio",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 33,
+   "matches": 0
+  },
+  {
+   "name": "Contentsquare",
+   "ats": "lever",
+   "ok": true,
+   "error": "",
+   "postings": 21,
+   "matches": 0
+  },
+  {
+   "name": "CRED",
+   "ats": "lever",
+   "ok": true,
+   "error": "",
+   "postings": 9,
+   "matches": 1
+  },
+  {
+   "name": "Databricks",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 779,
+   "matches": 0
+  },
+  {
+   "name": "Datadog",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 404,
+   "matches": 0
+  },
+  {
+   "name": "Deel",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "DevRev",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 2,
+   "matches": 0
+  },
+  {
+   "name": "Discord",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 26,
+   "matches": 0
+  },
+  {
+   "name": "Docker",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 26,
+   "matches": 0
+  },
+  {
+   "name": "Dropbox",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 81,
+   "matches": 0
+  },
+  {
+   "name": "Druva",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 16,
+   "matches": 0
+  },
+  {
+   "name": "Duolingo",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 60,
+   "matches": 0
+  },
+  {
+   "name": "Elastic",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 311,
+   "matches": 0
+  },
+  {
+   "name": "ElevenLabs",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 92,
+   "matches": 0
+  },
+  {
+   "name": "FamPay",
+   "ats": "lever",
+   "ok": true,
+   "error": "",
+   "postings": 9,
+   "matches": 0
+  },
+  {
+   "name": "Fi Money",
+   "ats": "lever",
+   "ok": true,
+   "error": "",
+   "postings": 5,
+   "matches": 0
+  },
+  {
+   "name": "Figma",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 154,
+   "matches": 0
+  },
+  {
+   "name": "Fivetran",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 169,
+   "matches": 0
+  },
+  {
+   "name": "Freshworks",
+   "ats": "smartrecruiters",
+   "ok": true,
+   "error": "",
+   "postings": 49,
+   "matches": 0
+  },
+  {
+   "name": "GitLab",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 239,
+   "matches": 0
+  },
+  {
+   "name": "Glance",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 25,
+   "matches": 0
+  },
+  {
+   "name": "Gong",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 66,
+   "matches": 0
+  },
+  {
+   "name": "Grafana Labs",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 121,
+   "matches": 0
+  },
+  {
+   "name": "Groww",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 10,
+   "matches": 0
+  },
+  {
+   "name": "Gusto",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 89,
+   "matches": 0
+  },
+  {
+   "name": "HackerRank",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 28,
+   "matches": 1
+  },
+  {
+   "name": "Harness",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 58,
+   "matches": 0
+  },
+  {
+   "name": "Harvey",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 339,
+   "matches": 0
+  },
+  {
+   "name": "Hevo Data",
+   "ats": "lever",
+   "ok": true,
+   "error": "",
+   "postings": 39,
+   "matches": 0
+  },
+  {
+   "name": "Hex",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 41,
+   "matches": 0
+  },
+  {
+   "name": "HighLevel",
+   "ats": "lever",
+   "ok": true,
+   "error": "",
+   "postings": 78,
+   "matches": 2
+  },
+  {
+   "name": "HubSpot",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 34,
+   "matches": 0
+  },
+  {
+   "name": "InMobi",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 66,
+   "matches": 0
+  },
+  {
+   "name": "Instacart",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 102,
+   "matches": 0
+  },
+  {
+   "name": "Intercom",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 151,
+   "matches": 0
+  },
+  {
+   "name": "Kissflow",
+   "ats": "workable",
+   "ok": true,
+   "error": "",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Klaviyo",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 132,
+   "matches": 0
+  },
+  {
+   "name": "Linear",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 32,
+   "matches": 0
+  },
+  {
+   "name": "Loom",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Lovable",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 79,
+   "matches": 0
+  },
+  {
+   "name": "Lyft",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 145,
+   "matches": 0
+  },
+  {
+   "name": "Meesho",
+   "ats": "lever",
+   "ok": true,
+   "error": "",
+   "postings": 64,
+   "matches": 0
+  },
+  {
+   "name": "Mercury",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Mindtickle",
+   "ats": "lever",
+   "ok": true,
+   "error": "",
+   "postings": 18,
+   "matches": 2
+  },
+  {
+   "name": "Miro",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 11,
+   "matches": 0
+  },
+  {
+   "name": "Mixpanel",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 38,
+   "matches": 0
+  },
+  {
+   "name": "Modal",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 65,
+   "matches": 0
+  },
+  {
+   "name": "MongoDB",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 448,
+   "matches": 0
+  },
+  {
+   "name": "Notion",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 169,
+   "matches": 0
+  },
+  {
+   "name": "Observe.AI",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 8,
+   "matches": 1
+  },
+  {
+   "name": "Okta",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 341,
+   "matches": 4
+  },
+  {
+   "name": "OpenAI",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 905,
+   "matches": 0
+  },
+  {
+   "name": "Palantir",
+   "ats": "lever",
+   "ok": true,
+   "error": "",
+   "postings": 309,
+   "matches": 0
+  },
+  {
+   "name": "Paytm",
+   "ats": "lever",
+   "ok": true,
+   "error": "",
+   "postings": 187,
+   "matches": 0
+  },
+  {
+   "name": "Perplexity",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 145,
+   "matches": 0
+  },
+  {
+   "name": "Pinterest",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 135,
+   "matches": 0
+  },
+  {
+   "name": "Plaid",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 134,
+   "matches": 0
+  },
+  {
+   "name": "Plane",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 37,
+   "matches": 0
+  },
+  {
+   "name": "Pocket FM",
+   "ats": "lever",
+   "ok": true,
+   "error": "",
+   "postings": 10,
+   "matches": 0
+  },
+  {
+   "name": "PostHog",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 11,
+   "matches": 0
+  },
+  {
+   "name": "Pylon",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 28,
+   "matches": 0
+  },
+  {
+   "name": "Ramp",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 184,
+   "matches": 0
+  },
+  {
+   "name": "Raycast",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Razorpay",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 22,
+   "matches": 0
+  },
+  {
+   "name": "Reddit",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 183,
+   "matches": 0
+  },
+  {
+   "name": "Remote.com",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Replit",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 33,
+   "matches": 0
+  },
+  {
+   "name": "Robinhood",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 186,
+   "matches": 0
+  },
+  {
+   "name": "Rubrik",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 235,
+   "matches": 0
+  },
+  {
+   "name": "Runway",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 3,
+   "matches": 0
+  },
+  {
+   "name": "Salesforce",
+   "ats": "workday",
+   "ok": true,
+   "error": "",
+   "postings": 40,
+   "matches": 0
+  },
+  {
+   "name": "Samsara",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 302,
+   "matches": 0
+  },
+  {
+   "name": "Sarvam AI",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 45,
+   "matches": 1
+  },
+  {
+   "name": "Sentry",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 38,
+   "matches": 0
+  },
+  {
+   "name": "Sigmoid",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 46,
+   "matches": 0
+  },
+  {
+   "name": "Smartsheet",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 81,
+   "matches": 2
+  },
+  {
+   "name": "SoFi",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 61,
+   "matches": 0
+  },
+  {
+   "name": "SpotDraft",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 10,
+   "matches": 0
+  },
+  {
+   "name": "Spotify",
+   "ats": "lever",
+   "ok": true,
+   "error": "",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Squarespace",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 24,
+   "matches": 0
+  },
+  {
+   "name": "Stripe",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 738,
+   "matches": 0
+  },
+  {
+   "name": "Supabase",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 81,
+   "matches": 0
+  },
+  {
+   "name": "Synthesia",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 16,
+   "matches": 0
+  },
+  {
+   "name": "Tekion",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 81,
+   "matches": 0
+  },
+  {
+   "name": "Toast",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 310,
+   "matches": 0
+  },
+  {
+   "name": "Toptal",
+   "ats": "lever",
+   "ok": true,
+   "error": "",
+   "postings": 22,
+   "matches": 0
+  },
+  {
+   "name": "Twilio",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 102,
+   "matches": 0
+  },
+  {
+   "name": "Typeform",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 6,
+   "matches": 0
+  },
+  {
+   "name": "Ubisoft",
+   "ats": "smartrecruiters",
+   "ok": true,
+   "error": "",
+   "postings": 107,
+   "matches": 0
+  },
+  {
+   "name": "Vercel",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Webflow",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Western Digital",
+   "ats": "smartrecruiters",
+   "ok": true,
+   "error": "",
+   "postings": 155,
+   "matches": 0
+  },
+  {
+   "name": "Wingify",
+   "ats": "workable",
+   "ok": true,
+   "error": "",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Wise",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 17,
+   "matches": 0
+  },
+  {
+   "name": "Writer",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 50,
+   "matches": 0
+  },
+  {
+   "name": "Zapier",
+   "ats": "ashby",
+   "ok": true,
+   "error": "",
+   "postings": 4,
+   "matches": 0
+  },
+  {
+   "name": "Zeta",
+   "ats": "lever",
+   "ok": true,
+   "error": "",
+   "postings": 32,
+   "matches": 0
+  },
+  {
+   "name": "Zluri",
+   "ats": "workable",
+   "ok": true,
+   "error": "",
+   "postings": 0,
+   "matches": 0
+  },
+  {
+   "name": "Zscaler",
+   "ats": "greenhouse",
+   "ok": true,
+   "error": "",
+   "postings": 347,
+   "matches": 1
+  }
+ ],
+ "jobs": [
+  {
+   "uid": "lever:cred:70783f5e-1264-4149-b165-bd3b72854da8",
+   "company": "CRED",
+   "ats": "lever",
+   "title": "product design",
+   "url": "https://jobs.lever.co/cred/70783f5e-1264-4149-b165-bd3b72854da8",
+   "location": "bengaluru",
+   "workplace": "onsite",
+   "region": "bangalore",
+   "level": "unspecified",
+   "posted_at": "2026-11-06T09:00:38+00:00",
+   "first_seen": "2026-12-16T19:32:43+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "smartrecruiters:BoschGroup:744000159553918",
+   "company": "Bosch",
+   "ats": "smartrecruiters",
+   "title": "UX Designer/ Java developer",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159553918",
+   "location": "bengaluru, , India",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "unspecified",
+   "posted_at": "2026-11-04T06:49:20.650Z",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:hackerrank:8392237",
+   "company": "HackerRank",
+   "ats": "greenhouse",
+   "title": "Senior Product Designer",
+   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8392237",
+   "location": "Hybrid in Bangalore, India",
+   "workplace": "hybrid",
+   "region": "bangalore",
+   "level": "senior",
+   "posted_at": "2026-11-29T23:51:32-05:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "lever:gohighlevel:4eac1849-29f4-4556-95fa-db283607c936",
+   "company": "HighLevel",
+   "ats": "lever",
+   "title": "Lead Product Designer",
+   "url": "https://jobs.lever.co/gohighlevel/4eac1849-29f4-4556-95fa-db283607c936",
+   "location": "India",
+   "workplace": "remote",
+   "region": "remote",
+   "level": "lead",
+   "posted_at": "2026-08-17T06:08:48+00:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "lever:gohighlevel:0ef426a8-6be5-4eb2-b28c-27cc96a18bd2",
+   "company": "HighLevel",
+   "ats": "lever",
+   "title": "Sr. Product Designer",
+   "url": "https://jobs.lever.co/gohighlevel/0ef426a8-6be5-4eb2-b28c-27cc96a18bd2",
+   "location": "India",
+   "workplace": "remote",
+   "region": "remote",
+   "level": "senior",
+   "posted_at": "2026-10-07T05:56:59+00:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "lever:mindtickle:729831a1-3b5d-42b1-8fae-de4ee21a1dc4",
+   "company": "Mindtickle",
+   "ats": "lever",
+   "title": "Lead Product Designer",
+   "url": "https://jobs.lever.co/mindtickle/729831a1-3b5d-42b1-8fae-de4ee21a1dc4",
+   "location": "Bengaluru, Karnataka | Pune, Maharashtra",
+   "workplace": "onsite",
+   "region": "bangalore",
+   "level": "lead",
+   "posted_at": "2026-10-06T15:38:32+00:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "lever:mindtickle:d22d1e61-9a11-4e19-ae78-2f170efbb0c2",
+   "company": "Mindtickle",
+   "ats": "lever",
+   "title": "Senior Product Designer",
+   "url": "https://jobs.lever.co/mindtickle/d22d1e61-9a11-4e19-ae78-2f170efbb0c2",
+   "location": "Bengaluru, Karnataka | Pune, Maharashtra",
+   "workplace": "onsite",
+   "region": "bangalore",
+   "level": "senior",
+   "posted_at": "2026-10-06T15:33:32+00:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:observeai:5409244008",
+   "company": "Observe.AI",
+   "ats": "greenhouse",
+   "title": "Interaction Designer",
+   "url": "https://www.observe.ai/position?gh_jid=5409244008",
+   "location": "Bengaluru",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "unspecified",
+   "posted_at": "2026-09-02T13:29:30-04:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:okta:8022979",
+   "company": "Okta",
+   "ats": "greenhouse",
+   "title": "Senior Product Designer",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022979",
+   "location": "Bengaluru",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "senior",
+   "posted_at": "2026-11-18T01:27:01-05:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:okta:8468181",
+   "company": "Okta",
+   "ats": "greenhouse",
+   "title": "Senior Product Designer, AI",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8468181",
+   "location": "Bengaluru",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "senior",
+   "posted_at": "2026-12-15T09:23:34-05:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:okta:8351641",
+   "company": "Okta",
+   "ats": "greenhouse",
+   "title": "Staff Product Designer ",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351641",
+   "location": "Bengaluru, India",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "staff",
+   "posted_at": "2026-11-04T04:34:09-05:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:okta:8232605",
+   "company": "Okta",
+   "ats": "greenhouse",
+   "title": "Staff UX Designer",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8232605",
+   "location": "Bengaluru",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "staff",
+   "posted_at": "2026-09-25T04:20:35-04:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "ashby:sarvam:79bb725b-83d4-400c-a207-e2b0a7ccec68",
+   "company": "Sarvam AI",
+   "ats": "ashby",
+   "title": "Product Designer ",
+   "url": "https://jobs.ashbyhq.com/sarvam/79bb725b-83d4-400c-a207-e2b0a7ccec68",
+   "location": "Bengaluru | India",
+   "workplace": "onsite",
+   "region": "bangalore",
+   "level": "unspecified",
+   "posted_at": "2026-05-19T03:45:42.145+00:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:smartsheet:8433255",
+   "company": "Smartsheet",
+   "ats": "greenhouse",
+   "title": "Principal Product Designer",
+   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8433255",
+   "location": "Bangalore, INDIA",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "principal",
+   "posted_at": "2026-12-01T08:29:28-05:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:smartsheet:8441388",
+   "company": "Smartsheet",
+   "ats": "greenhouse",
+   "title": "Product Designer II",
+   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8441388",
+   "location": "Bangalore, INDIA",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "mid",
+   "posted_at": "2026-12-03T05:16:13-05:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:zscaler:5271542007",
+   "company": "Zscaler",
+   "ats": "greenhouse",
+   "title": "Senior Product Designer, Design System",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271542007",
+   "location": "Bangalore, IND; Hyderabad, IND; Mohali, IND; Pune, IND",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "senior",
+   "posted_at": "2026-11-02T23:02:02-05:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-16T19:32:43+00:00",
+   "active": true,
+   "baseline": true
+  }
+ ],
+ "last_scan_seconds": 21.2,
+ "alert_errors": []
+}

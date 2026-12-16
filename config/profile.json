@@ -1,0 +1,47 @@
+{
+  "_comment": "What counts as a match. Regexes are case-insensitive. Edit freely.",
+
+  "role_patterns": [
+    "\\b(product|ux|ui|ui\\s*/\\s*ux|ux\\s*/\\s*ui|ui-ux|ux-ui|interaction|experience|user experience|digital product|saas|platform|mobile|web|growth|fintech|b2b|consumer)\\s+designer\\b",
+    "\\bproduct design(er)?\\s*(lead|manager)\\b",
+    "\\b(lead|staff|principal|senior|sr\\.?)\\s+designer\\b",
+    "\\bdesign lead\\b",
+    "\\bux lead\\b",
+    "^\\W*((senior|sr\\.?|lead|staff|principal)\\s+)?(product|ux|ui/ux)\\s+design\\W*$",
+    "\\bdesigner\\s*[,(\\-–]\\s*(product|ux|ui)\\b"
+  ],
+
+  "exclude_patterns": [
+    "\\bintern(ship)?\\b", "\\bjunior\\b", "\\bjr\\.?\\b", "\\bassociate\\b", "\\bgraduate\\b",
+    "\\btrainee\\b", "\\bapprentice\\b", "\\bentry[- ]level\\b",
+    "\\bgraphic\\b", "\\bmotion\\b", "\\bgame\\b", "\\bfashion\\b", "\\binterior\\b",
+    "\\binstructional\\b", "\\bindustrial\\b", "\\bmechanical\\b", "\\bhardware\\b",
+    "\\bcircuit\\b", "\\basic\\b", "\\bvlsi\\b", "\\bpcb\\b", "\\bphysical design\\b",
+    "\\bdesign (engineer|verification)\\b", "\\bsolution(s)? designer\\b",
+    "\\bcontent designer\\b", "\\bservice designer\\b", "\\bpackaging\\b",
+    "\\bbrand\\b", "\\bcommunication designer\\b", "\\bresearcher\\b", "\\brecruiter\\b",
+    "\\b(vp|vice president|director|head)\\b"
+  ],
+
+  "levels_wanted": ["senior", "lead", "staff", "principal", "manager", "mid", "unspecified"],
+
+  "bangalore_patterns": ["\\bbangalore\\b", "\\bbengaluru\\b", "\\bbengalore\\b", "\\bblr\\b", "\\bkarnataka\\b"],
+
+  "remote_ok_regions": [
+    "\\bindia\\b", "\\bapac\\b", "\\basia\\b", "\\bapj\\b", "\\banywhere\\b", "\\bworldwide\\b",
+    "\\bglobal\\b", "\\binternational\\b"
+  ],
+
+  "remote_blocked_regions": [
+    "\\bus\\b", "\\busa\\b", "\\bu\\.s\\.?\\b", "\\bunited states\\b", "\\bamericas?\\b", "\\bnorth america\\b",
+    "\\bcanada\\b", "\\blatam\\b", "\\bbrazil\\b", "\\bmexico\\b", "\\bargentina\\b", "\\bcolombia\\b",
+    "\\bemea\\b", "\\beurope\\b", "\\beu\\b", "\\buk\\b", "\\bunited kingdom\\b", "\\bgermany\\b",
+    "\\bfrance\\b", "\\bspain\\b", "\\bportugal\\b", "\\bnetherlands\\b", "\\bpoland\\b", "\\bireland\\b",
+    "\\baustralia\\b", "\\bnew zealand\\b", "\\bjapan\\b", "\\bsingapore\\b", "\\bphilippines\\b",
+    "\\bisrael\\b", "\\bnigeria\\b", "\\bkenya\\b", "\\bsouth africa\\b", "\\bpst\\b", "\\best\\b", "\\bcet\\b"
+  ],
+
+  "include_india_unspecified": true,
+
+  "search_text": "designer"
+}

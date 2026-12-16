@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Radar</title>
+<meta name="description" content="Senior Product Designer roles in Bangalore and remote, read straight from company careers pages.">
+<link rel="alternate" type="application/rss+xml" title="Design Radar" href="feed.xml">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='none' stroke='%23e8590c' stroke-width='3'/><circle cx='16' cy='16' r='5' fill='%23e8590c'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <div class="brand">
+      <span class="dot" aria-hidden="true"></span>
+      <div>
+        <h1>Design Radar</h1>
+        <p class="sub">Senior Product Designer roles in Bangalore &amp; remote, read straight from careers pages.</p>
+      </div>
+    </div>
+    <div class="scan" id="scan" aria-live="polite">Loading…</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" id="stats" aria-label="Summary"></section>
+
+  <section class="filters" aria-label="Filters">
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search company or title" autocomplete="off">
+    </div>
+    <div class="group" role="group" aria-label="Where">
+      <span class="label">Where</span>
+      <div class="seg" data-key="region">
+        <button data-v="all">All</button><button data-v="bangalore">Bangalore</button><button data-v="remote">Remote</button><button data-v="india">India, city TBC</button>
+      </div>
+    </div>
+    <div class="group" role="group" aria-label="Work mode">
+      <span class="label">Mode</span>
+      <div class="seg" data-key="mode">
+        <button data-v="all">Any</button><button data-v="hybrid">Hybrid</button><button data-v="onsite">Office</button><button data-v="remote">Remote</button>
+      </div>
+    </div>
+    <div class="group" role="group" aria-label="Level">
+      <span class="label">Level</span>
+      <div class="chips" data-key="levels">
+        <button data-v="senior">Senior</button><button data-v="lead">Lead</button><button data-v="staff">Staff+</button><button data-v="manager">Manager</button><button data-v="mid">Mid (II)</button><button data-v="unspecified">Unlevelled</button>
+      </div>
+    </div>
+    <div class="group" role="group" aria-label="Found">
+      <span class="label">Found</span>
+      <div class="seg" data-key="fresh">
+        <button data-v="all">Any time</button><button data-v="1">24 h</button><button data-v="7">7 days</button>
+      </div>
+    </div>
+    <div class="group" role="group" aria-label="Show">
+      <span class="label">Show</span>
+      <div class="seg" data-key="list">
+        <button data-v="open">Open</button><button data-v="saved">Saved</button><button data-v="applied">Applied</button><button data-v="hidden">Hidden</button><button data-v="closed">Closed</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="list" class="list" aria-live="polite"></section>
+
+  <details class="sources" id="sources">
+    <summary></summary>
+    <div class="src-grid" id="srcGrid"></div>
+  </details>
+</main>
+
+<footer class="wrap foot">
+  <span>Checked every few minutes against each company's own careers feed.</span>
+  <span><a href="feed.xml">RSS</a> · <button class="linkish" id="notifyBtn">Notify me in this tab</button></span>
+</footer>
+
+<template id="rowTpl">
+  <article class="row">
+    <div class="logo" aria-hidden="true"></div>
+    <div class="main">
+      <a class="title" target="_blank" rel="noopener"></a>
+      <div class="meta"><span class="company"></span><span class="sep">·</span><span class="loc"></span></div>
+      <div class="tags"></div>
+    </div>
+    <div class="side">
+      <div class="when"></div>
+      <div class="acts">
+        <button class="act save" title="Save" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
+        <button class="act applied" title="Mark applied" aria-label="Mark applied"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></button>
+        <button class="act hide" title="Hide" aria-label="Hide"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+    </div>
+  </article>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>
