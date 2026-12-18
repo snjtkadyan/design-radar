@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:35:38+00:00",
+ "generated_at": "2026-12-18T14:13:05+00:00",
  "scanned": {
   "greenhouse:affirm": "2026-12-16T19:26:23+00:00",
   "greenhouse:agoda": "2026-12-16T19:26:23+00:00",
@@ -128,7 +128,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 218,
+   "postings": 215,
    "matches": 0
   },
   {
@@ -136,7 +136,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 308,
+   "postings": 301,
    "matches": 0
   },
   {
@@ -144,7 +144,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 175,
+   "postings": 182,
    "matches": 0
   },
   {
@@ -160,7 +160,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 529,
+   "postings": 522,
    "matches": 0
   },
   {
@@ -168,7 +168,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 21,
+   "postings": 20,
    "matches": 0
   },
   {
@@ -192,7 +192,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 119,
+   "postings": 116,
    "matches": 0
   },
   {
@@ -208,7 +208,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 24,
+   "postings": 23,
    "matches": 0
   },
   {
@@ -224,7 +224,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 272,
+   "postings": 274,
    "matches": 0
   },
   {
@@ -248,7 +248,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 248,
+   "postings": 251,
    "matches": 0
   },
   {
@@ -256,7 +256,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 77,
+   "postings": 76,
    "matches": 0
   },
   {
@@ -272,7 +272,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 556,
+   "postings": 557,
    "matches": 0
   },
   {
@@ -280,7 +280,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 224,
+   "postings": 223,
    "matches": 0
   },
   {
@@ -288,7 +288,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 33,
+   "postings": 19,
    "matches": 0
   },
   {
@@ -296,7 +296,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 21,
+   "postings": 19,
    "matches": 0
   },
   {
@@ -304,7 +304,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 9,
+   "postings": 14,
    "matches": 1
   },
   {
@@ -312,7 +312,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 779,
+   "postings": 751,
    "matches": 0
   },
   {
@@ -320,7 +320,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 404,
+   "postings": 402,
    "matches": 0
   },
   {
@@ -344,7 +344,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 26,
+   "postings": 24,
    "matches": 0
   },
   {
@@ -352,7 +352,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 26,
+   "postings": 28,
    "matches": 0
   },
   {
@@ -360,7 +360,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 81,
+   "postings": 85,
    "matches": 0
   },
   {
@@ -368,7 +368,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 16,
+   "postings": 18,
    "matches": 0
   },
   {
@@ -376,7 +376,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 60,
+   "postings": 61,
    "matches": 0
   },
   {
@@ -384,7 +384,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 311,
+   "postings": 313,
    "matches": 0
   },
   {
@@ -392,7 +392,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 92,
+   "postings": 90,
    "matches": 0
   },
   {
@@ -424,7 +424,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 154,
+   "postings": 156,
    "matches": 0
   },
   {
@@ -440,7 +440,7 @@
    "ats": "smartrecruiters",
    "ok": true,
    "error": "",
-   "postings": 49,
+   "postings": 51,
    "matches": 0
   },
   {
@@ -448,7 +448,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 239,
+   "postings": 234,
    "matches": 0
   },
   {
@@ -472,7 +472,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 121,
+   "postings": 120,
    "matches": 0
   },
   {
@@ -488,7 +488,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 89,
+   "postings": 78,
    "matches": 0
   },
   {
@@ -496,7 +496,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 28,
+   "postings": 29,
    "matches": 1
   },
   {
@@ -504,7 +504,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 58,
+   "postings": 57,
    "matches": 0
   },
   {
@@ -512,7 +512,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 339,
+   "postings": 319,
    "matches": 0
   },
   {
@@ -536,7 +536,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 78,
+   "postings": 77,
    "matches": 2
   },
   {
@@ -544,7 +544,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 34,
+   "postings": 30,
    "matches": 0
   },
   {
@@ -552,7 +552,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 66,
+   "postings": 57,
    "matches": 0
   },
   {
@@ -560,7 +560,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 102,
+   "postings": 89,
    "matches": 0
   },
   {
@@ -568,7 +568,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 151,
+   "postings": 155,
    "matches": 0
   },
   {
@@ -608,7 +608,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 79,
+   "postings": 78,
    "matches": 0
   },
   {
@@ -616,7 +616,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 145,
+   "postings": 147,
    "matches": 0
   },
   {
@@ -648,7 +648,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 11,
+   "postings": 10,
    "matches": 0
   },
   {
@@ -656,7 +656,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 38,
+   "postings": 37,
    "matches": 0
   },
   {
@@ -672,7 +672,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 448,
+   "postings": 450,
    "matches": 0
   },
   {
@@ -680,7 +680,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 169,
+   "postings": 172,
    "matches": 0
   },
   {
@@ -688,7 +688,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 8,
+   "postings": 7,
    "matches": 1
   },
   {
@@ -696,15 +696,15 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 340,
-   "matches": 4
+   "postings": 336,
+   "matches": 3
   },
   {
    "name": "OpenAI",
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 905,
+   "postings": 896,
    "matches": 0
   },
   {
@@ -712,7 +712,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 309,
+   "postings": 314,
    "matches": 0
   },
   {
@@ -720,7 +720,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 187,
+   "postings": 188,
    "matches": 0
   },
   {
@@ -728,7 +728,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 145,
+   "postings": 152,
    "matches": 0
   },
   {
@@ -736,7 +736,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 135,
+   "postings": 131,
    "matches": 0
   },
   {
@@ -744,7 +744,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 134,
+   "postings": 133,
    "matches": 0
   },
   {
@@ -768,7 +768,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 11,
+   "postings": 6,
    "matches": 0
   },
   {
@@ -784,7 +784,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 184,
+   "postings": 183,
    "matches": 0
   },
   {
@@ -800,7 +800,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 22,
+   "postings": 25,
    "matches": 0
   },
   {
@@ -808,7 +808,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 183,
+   "postings": 175,
    "matches": 0
   },
   {
@@ -832,7 +832,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 186,
+   "postings": 214,
    "matches": 0
   },
   {
@@ -840,7 +840,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 235,
+   "postings": 232,
    "matches": 0
   },
   {
@@ -864,7 +864,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 302,
+   "postings": 310,
    "matches": 0
   },
   {
@@ -888,7 +888,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 46,
+   "postings": 47,
    "matches": 0
   },
   {
@@ -896,7 +896,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 81,
+   "postings": 78,
    "matches": 2
   },
   {
@@ -904,7 +904,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 61,
+   "postings": 67,
    "matches": 0
   },
   {
@@ -928,7 +928,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 24,
+   "postings": 23,
    "matches": 0
   },
   {
@@ -936,7 +936,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 738,
+   "postings": 741,
    "matches": 0
   },
   {
@@ -952,7 +952,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 16,
+   "postings": 11,
    "matches": 0
   },
   {
@@ -960,7 +960,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 81,
+   "postings": 57,
    "matches": 0
   },
   {
@@ -968,7 +968,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 310,
+   "postings": 302,
    "matches": 0
   },
   {
@@ -976,7 +976,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 22,
+   "postings": 20,
    "matches": 0
   },
   {
@@ -984,7 +984,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 102,
+   "postings": 108,
    "matches": 0
   },
   {
@@ -1000,7 +1000,7 @@
    "ats": "smartrecruiters",
    "ok": true,
    "error": "",
-   "postings": 107,
+   "postings": 106,
    "matches": 0
   },
   {
@@ -1024,7 +1024,7 @@
    "ats": "smartrecruiters",
    "ok": true,
    "error": "",
-   "postings": 155,
+   "postings": 171,
    "matches": 0
   },
   {
@@ -1056,7 +1056,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 4,
+   "postings": 2,
    "matches": 0
   },
   {
@@ -1080,7 +1080,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 347,
+   "postings": 344,
    "matches": 1
   }
  ],
@@ -1097,7 +1097,7 @@
    "level": "unspecified",
    "posted_at": "2026-11-06T09:00:38+00:00",
    "first_seen": "2026-12-16T19:32:43+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
+   "last_seen": "2026-12-18T14:13:05+00:00",
    "active": true,
    "baseline": true
   },
@@ -1113,7 +1113,7 @@
    "level": "unspecified",
    "posted_at": "2026-11-04T06:49:20.650Z",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
+   "last_seen": "2026-12-18T14:13:05+00:00",
    "active": true,
    "baseline": true
   },
@@ -1129,7 +1129,7 @@
    "level": "senior",
    "posted_at": "2026-11-29T23:51:32-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
+   "last_seen": "2026-12-18T14:13:05+00:00",
    "active": true,
    "baseline": true
   },
@@ -1145,7 +1145,7 @@
    "level": "lead",
    "posted_at": "2026-08-17T06:08:48+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
+   "last_seen": "2026-12-18T14:13:05+00:00",
    "active": true,
    "baseline": true
   },
@@ -1161,7 +1161,7 @@
    "level": "senior",
    "posted_at": "2026-10-07T05:56:59+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
+   "last_seen": "2026-12-18T14:13:05+00:00",
    "active": true,
    "baseline": true
   },
@@ -1177,7 +1177,7 @@
    "level": "lead",
    "posted_at": "2026-10-06T15:38:32+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
+   "last_seen": "2026-12-18T14:13:05+00:00",
    "active": true,
    "baseline": true
   },
@@ -1193,7 +1193,7 @@
    "level": "senior",
    "posted_at": "2026-10-06T15:33:32+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
+   "last_seen": "2026-12-18T14:13:05+00:00",
    "active": true,
    "baseline": true
   },
@@ -1209,7 +1209,119 @@
    "level": "unspecified",
    "posted_at": "2026-09-02T13:29:30-04:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
+   "last_seen": "2026-12-18T14:13:05+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:okta:8468181",
+   "company": "Okta",
+   "ats": "greenhouse",
+   "title": "Senior Product Designer, AI",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8468181",
+   "location": "Bengaluru",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "senior",
+   "posted_at": "2026-12-15T09:23:34-05:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-18T14:13:05+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:okta:8351641",
+   "company": "Okta",
+   "ats": "greenhouse",
+   "title": "Staff Product Designer ",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351641",
+   "location": "Bengaluru, India",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "staff",
+   "posted_at": "2026-11-04T04:34:09-05:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-18T14:13:05+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:okta:8232605",
+   "company": "Okta",
+   "ats": "greenhouse",
+   "title": "Staff UX Designer",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8232605",
+   "location": "Bengaluru",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "staff",
+   "posted_at": "2026-09-25T04:20:35-04:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-18T14:13:05+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "ashby:sarvam:79bb725b-83d4-400c-a207-e2b0a7ccec68",
+   "company": "Sarvam AI",
+   "ats": "ashby",
+   "title": "Product Designer ",
+   "url": "https://jobs.ashbyhq.com/sarvam/79bb725b-83d4-400c-a207-e2b0a7ccec68",
+   "location": "Bengaluru | India",
+   "workplace": "onsite",
+   "region": "bangalore",
+   "level": "unspecified",
+   "posted_at": "2026-05-19T03:45:42.145+00:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-18T14:13:05+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:smartsheet:8433255",
+   "company": "Smartsheet",
+   "ats": "greenhouse",
+   "title": "Principal Product Designer",
+   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8433255",
+   "location": "Bangalore, INDIA",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "principal",
+   "posted_at": "2026-12-01T08:29:28-05:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-18T14:13:05+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:smartsheet:8441388",
+   "company": "Smartsheet",
+   "ats": "greenhouse",
+   "title": "Product Designer II",
+   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8441388",
+   "location": "Bangalore, INDIA",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "mid",
+   "posted_at": "2026-12-03T05:16:13-05:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-18T14:13:05+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:zscaler:5271542007",
+   "company": "Zscaler",
+   "ats": "greenhouse",
+   "title": "Senior Product Designer, Design System",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271542007",
+   "location": "Bangalore, IND; Hyderabad, IND; Mohali, IND; Pune, IND",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "senior",
+   "posted_at": "2026-11-02T23:02:02-05:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-18T14:13:05+00:00",
    "active": true,
    "baseline": true
   },
@@ -1226,122 +1338,11 @@
    "posted_at": "2026-11-18T01:27:01-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
    "last_seen": "2026-12-16T19:35:38+00:00",
-   "active": true,
-   "baseline": true
-  },
-  {
-   "uid": "greenhouse:okta:8468181",
-   "company": "Okta",
-   "ats": "greenhouse",
-   "title": "Senior Product Designer, AI",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8468181",
-   "location": "Bengaluru",
-   "workplace": "",
-   "region": "bangalore",
-   "level": "senior",
-   "posted_at": "2026-12-15T09:23:34-05:00",
-   "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
-   "active": true,
-   "baseline": true
-  },
-  {
-   "uid": "greenhouse:okta:8351641",
-   "company": "Okta",
-   "ats": "greenhouse",
-   "title": "Staff Product Designer ",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351641",
-   "location": "Bengaluru, India",
-   "workplace": "",
-   "region": "bangalore",
-   "level": "staff",
-   "posted_at": "2026-11-04T04:34:09-05:00",
-   "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
-   "active": true,
-   "baseline": true
-  },
-  {
-   "uid": "greenhouse:okta:8232605",
-   "company": "Okta",
-   "ats": "greenhouse",
-   "title": "Staff UX Designer",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8232605",
-   "location": "Bengaluru",
-   "workplace": "",
-   "region": "bangalore",
-   "level": "staff",
-   "posted_at": "2026-09-25T04:20:35-04:00",
-   "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
-   "active": true,
-   "baseline": true
-  },
-  {
-   "uid": "ashby:sarvam:79bb725b-83d4-400c-a207-e2b0a7ccec68",
-   "company": "Sarvam AI",
-   "ats": "ashby",
-   "title": "Product Designer ",
-   "url": "https://jobs.ashbyhq.com/sarvam/79bb725b-83d4-400c-a207-e2b0a7ccec68",
-   "location": "Bengaluru | India",
-   "workplace": "onsite",
-   "region": "bangalore",
-   "level": "unspecified",
-   "posted_at": "2026-05-19T03:45:42.145+00:00",
-   "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
-   "active": true,
-   "baseline": true
-  },
-  {
-   "uid": "greenhouse:smartsheet:8433255",
-   "company": "Smartsheet",
-   "ats": "greenhouse",
-   "title": "Principal Product Designer",
-   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8433255",
-   "location": "Bangalore, INDIA",
-   "workplace": "",
-   "region": "bangalore",
-   "level": "principal",
-   "posted_at": "2026-12-01T08:29:28-05:00",
-   "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
-   "active": true,
-   "baseline": true
-  },
-  {
-   "uid": "greenhouse:smartsheet:8441388",
-   "company": "Smartsheet",
-   "ats": "greenhouse",
-   "title": "Product Designer II",
-   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8441388",
-   "location": "Bangalore, INDIA",
-   "workplace": "",
-   "region": "bangalore",
-   "level": "mid",
-   "posted_at": "2026-12-03T05:16:13-05:00",
-   "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
-   "active": true,
-   "baseline": true
-  },
-  {
-   "uid": "greenhouse:zscaler:5271542007",
-   "company": "Zscaler",
-   "ats": "greenhouse",
-   "title": "Senior Product Designer, Design System",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271542007",
-   "location": "Bangalore, IND; Hyderabad, IND; Mohali, IND; Pune, IND",
-   "workplace": "",
-   "region": "bangalore",
-   "level": "senior",
-   "posted_at": "2026-11-02T23:02:02-05:00",
-   "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
-   "active": true,
-   "baseline": true
+   "active": false,
+   "baseline": true,
+   "closed_at": "2026-12-18T14:13:05+00:00"
   }
  ],
- "last_scan_seconds": 8.4,
+ "last_scan_seconds": 21.5,
  "alert_errors": []
 }
