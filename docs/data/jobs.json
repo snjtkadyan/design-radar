@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:50:54+00:00",
+ "generated_at": "2026-12-21T23:09:26+00:00",
  "scanned": {
   "greenhouse:affirm": "2026-12-16T19:26:23+00:00",
   "greenhouse:agoda": "2026-12-16T19:26:23+00:00",
@@ -136,7 +136,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 218,
+   "postings": 213,
    "matches": 0
   },
   {
@@ -152,7 +152,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 190,
+   "postings": 194,
    "matches": 0
   },
   {
@@ -176,7 +176,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 25,
+   "postings": 21,
    "matches": 0
   },
   {
@@ -184,7 +184,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 49,
+   "postings": 47,
    "matches": 0
   },
   {
@@ -192,7 +192,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 724,
+   "postings": 725,
    "matches": 0
   },
   {
@@ -232,7 +232,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 278,
+   "postings": 283,
    "matches": 0
   },
   {
@@ -256,7 +256,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 251,
+   "postings": 252,
    "matches": 0
   },
   {
@@ -264,7 +264,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 76,
+   "postings": 77,
    "matches": 0
   },
   {
@@ -272,7 +272,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 54,
+   "postings": 55,
    "matches": 0
   },
   {
@@ -280,7 +280,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 561,
+   "postings": 556,
    "matches": 0
   },
   {
@@ -288,7 +288,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 221,
+   "postings": 218,
    "matches": 0
   },
   {
@@ -304,7 +304,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 19,
+   "postings": 18,
    "matches": 0
   },
   {
@@ -312,7 +312,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 16,
+   "postings": 15,
    "matches": 1
   },
   {
@@ -320,7 +320,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 745,
+   "postings": 730,
    "matches": 0
   },
   {
@@ -328,7 +328,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 396,
+   "postings": 394,
    "matches": 0
   },
   {
@@ -376,7 +376,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 18,
+   "postings": 19,
    "matches": 0
   },
   {
@@ -392,7 +392,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 323,
+   "postings": 331,
    "matches": 0
   },
   {
@@ -400,7 +400,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 86,
+   "postings": 80,
    "matches": 0
   },
   {
@@ -440,7 +440,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 166,
+   "postings": 159,
    "matches": 0
   },
   {
@@ -448,7 +448,7 @@
    "ats": "smartrecruiters",
    "ok": true,
    "error": "",
-   "postings": 51,
+   "postings": 50,
    "matches": 0
   },
   {
@@ -456,7 +456,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 227,
+   "postings": 230,
    "matches": 0
   },
   {
@@ -472,7 +472,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 65,
+   "postings": 63,
    "matches": 0
   },
   {
@@ -496,7 +496,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 82,
+   "postings": 84,
    "matches": 0
   },
   {
@@ -512,7 +512,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 58,
+   "postings": 60,
    "matches": 0
   },
   {
@@ -520,7 +520,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 320,
+   "postings": 321,
    "matches": 0
   },
   {
@@ -536,7 +536,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 41,
+   "postings": 42,
    "matches": 0
   },
   {
@@ -544,7 +544,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 78,
+   "postings": 80,
    "matches": 2
   },
   {
@@ -552,7 +552,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 31,
+   "postings": 33,
    "matches": 0
   },
   {
@@ -568,7 +568,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 82,
+   "postings": 72,
    "matches": 0
   },
   {
@@ -576,7 +576,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 160,
+   "postings": 158,
    "matches": 0
   },
   {
@@ -592,7 +592,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 131,
+   "postings": 113,
    "matches": 0
   },
   {
@@ -600,7 +600,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 32,
+   "postings": 33,
    "matches": 0
   },
   {
@@ -624,7 +624,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 141,
+   "postings": 142,
    "matches": 0
   },
   {
@@ -680,7 +680,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 453,
+   "postings": 449,
    "matches": 0
   },
   {
@@ -688,7 +688,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 172,
+   "postings": 174,
    "matches": 0
   },
   {
@@ -704,7 +704,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 332,
+   "postings": 337,
    "matches": 3
   },
   {
@@ -712,7 +712,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 905,
+   "postings": 895,
    "matches": 0
   },
   {
@@ -728,7 +728,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 189,
+   "postings": 188,
    "matches": 0
   },
   {
@@ -736,7 +736,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 152,
+   "postings": 151,
    "matches": 0
   },
   {
@@ -744,7 +744,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 128,
+   "postings": 127,
    "matches": 0
   },
   {
@@ -768,7 +768,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 10,
+   "postings": 11,
    "matches": 0
   },
   {
@@ -776,7 +776,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 5,
+   "postings": 6,
    "matches": 0
   },
   {
@@ -792,7 +792,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 183,
+   "postings": 181,
    "matches": 0
   },
   {
@@ -800,7 +800,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 23,
+   "postings": 24,
    "matches": 0
   },
   {
@@ -808,7 +808,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 175,
+   "postings": 174,
    "matches": 0
   },
   {
@@ -832,7 +832,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 214,
+   "postings": 216,
    "matches": 0
   },
   {
@@ -840,7 +840,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 240,
+   "postings": 238,
    "matches": 0
   },
   {
@@ -864,7 +864,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 308,
+   "postings": 317,
    "matches": 0
   },
   {
@@ -872,7 +872,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 45,
+   "postings": 46,
    "matches": 1
   },
   {
@@ -896,7 +896,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 80,
+   "postings": 79,
    "matches": 2
   },
   {
@@ -904,7 +904,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 67,
+   "postings": 72,
    "matches": 0
   },
   {
@@ -936,7 +936,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 738,
+   "postings": 733,
    "matches": 0
   },
   {
@@ -944,15 +944,15 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 83,
-   "matches": 0
+   "postings": 84,
+   "matches": 1
   },
   {
    "name": "Synthesia",
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 11,
+   "postings": 14,
    "matches": 0
   },
   {
@@ -960,7 +960,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 53,
+   "postings": 48,
    "matches": 0
   },
   {
@@ -968,7 +968,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 306,
+   "postings": 321,
    "matches": 0
   },
   {
@@ -976,7 +976,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 20,
+   "postings": 17,
    "matches": 0
   },
   {
@@ -984,7 +984,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 103,
+   "postings": 108,
    "matches": 0
   },
   {
@@ -1000,7 +1000,7 @@
    "ats": "smartrecruiters",
    "ok": true,
    "error": "",
-   "postings": 109,
+   "postings": 108,
    "matches": 0
   },
   {
@@ -1064,7 +1064,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 32,
+   "postings": 30,
    "matches": 0
   },
   {
@@ -1080,11 +1080,27 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 340,
+   "postings": 338,
    "matches": 1
   }
  ],
  "jobs": [
+  {
+   "uid": "ashby:supabase:5fba74d3-460a-49e5-86cf-d566599bc631",
+   "company": "Supabase",
+   "ats": "ashby",
+   "title": "Senior Product Designer",
+   "url": "https://jobs.ashbyhq.com/supabase/5fba74d3-460a-49e5-86cf-d566599bc631",
+   "location": "Remote, Global",
+   "workplace": "remote",
+   "region": "remote",
+   "level": "senior",
+   "posted_at": "2026-12-21T17:28:47.079+00:00",
+   "first_seen": "2026-12-21T23:09:26+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
+   "active": true,
+   "baseline": false
+  },
   {
    "uid": "lever:cred:70783f5e-1264-4149-b165-bd3b72854da8",
    "company": "CRED",
@@ -1097,7 +1113,7 @@
    "level": "unspecified",
    "posted_at": "2026-11-06T09:00:38+00:00",
    "first_seen": "2026-12-16T19:32:43+00:00",
-   "last_seen": "2026-12-21T06:50:54+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
    "active": true,
    "baseline": true
   },
@@ -1113,7 +1129,7 @@
    "level": "unspecified",
    "posted_at": "2026-11-04T06:49:20.650Z",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-21T06:50:54+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
    "active": true,
    "baseline": true
   },
@@ -1129,7 +1145,7 @@
    "level": "senior",
    "posted_at": "2026-11-29T23:51:32-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-21T06:50:54+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
    "active": true,
    "baseline": true
   },
@@ -1145,7 +1161,7 @@
    "level": "lead",
    "posted_at": "2026-08-17T06:08:48+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-21T06:50:54+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
    "active": true,
    "baseline": true
   },
@@ -1161,7 +1177,7 @@
    "level": "senior",
    "posted_at": "2026-10-07T05:56:59+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-21T06:50:54+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
    "active": true,
    "baseline": true
   },
@@ -1177,7 +1193,7 @@
    "level": "lead",
    "posted_at": "2026-10-06T15:38:32+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-21T06:50:54+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
    "active": true,
    "baseline": true
   },
@@ -1193,7 +1209,7 @@
    "level": "senior",
    "posted_at": "2026-10-06T15:33:32+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-21T06:50:54+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
    "active": true,
    "baseline": true
   },
@@ -1209,7 +1225,7 @@
    "level": "unspecified",
    "posted_at": "2026-09-02T13:29:30-04:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-21T06:50:54+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
    "active": true,
    "baseline": true
   },
@@ -1225,7 +1241,7 @@
    "level": "senior",
    "posted_at": "2026-12-15T09:23:34-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-21T06:50:54+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
    "active": true,
    "baseline": true
   },
@@ -1241,7 +1257,7 @@
    "level": "staff",
    "posted_at": "2026-11-04T04:34:09-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-21T06:50:54+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
    "active": true,
    "baseline": true
   },
@@ -1257,7 +1273,7 @@
    "level": "unspecified",
    "posted_at": "2026-05-19T03:45:42.145+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-21T06:50:54+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
    "active": true,
    "baseline": true
   },
@@ -1273,7 +1289,7 @@
    "level": "principal",
    "posted_at": "2026-12-01T08:29:28-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-21T06:50:54+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
    "active": true,
    "baseline": true
   },
@@ -1289,7 +1305,7 @@
    "level": "mid",
    "posted_at": "2026-12-03T05:16:13-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-21T06:50:54+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
    "active": true,
    "baseline": true
   },
@@ -1305,7 +1321,7 @@
    "level": "senior",
    "posted_at": "2026-11-02T23:02:02-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-21T06:50:54+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
    "active": true,
    "baseline": true
   },
@@ -1321,7 +1337,7 @@
    "level": "senior",
    "posted_at": "2026-11-18T01:27:01-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-21T06:50:54+00:00",
+   "last_seen": "2026-12-21T23:09:26+00:00",
    "active": true,
    "baseline": true
   },
@@ -1343,6 +1359,6 @@
    "closed_at": "2026-12-18T18:58:01+00:00"
   }
  ],
- "last_scan_seconds": 9.2,
+ "last_scan_seconds": 5.5,
  "alert_errors": []
 }
