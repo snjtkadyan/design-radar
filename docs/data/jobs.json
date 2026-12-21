@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:58:47+00:00",
+ "generated_at": "2026-12-21T06:50:54+00:00",
  "scanned": {
   "greenhouse:affirm": "2026-12-16T19:26:23+00:00",
   "greenhouse:agoda": "2026-12-16T19:26:23+00:00",
@@ -144,7 +144,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 300,
+   "postings": 297,
    "matches": 0
   },
   {
@@ -152,7 +152,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 189,
+   "postings": 190,
    "matches": 0
   },
   {
@@ -168,7 +168,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 521,
+   "postings": 522,
    "matches": 0
   },
   {
@@ -192,7 +192,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 727,
+   "postings": 724,
    "matches": 0
   },
   {
@@ -232,7 +232,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 283,
+   "postings": 278,
    "matches": 0
   },
   {
@@ -248,7 +248,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 320,
+   "postings": 319,
    "matches": 0
   },
   {
@@ -280,7 +280,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 560,
+   "postings": 561,
    "matches": 0
   },
   {
@@ -312,7 +312,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 14,
+   "postings": 16,
    "matches": 1
   },
   {
@@ -328,7 +328,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 392,
+   "postings": 396,
    "matches": 0
   },
   {
@@ -400,7 +400,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 87,
+   "postings": 86,
    "matches": 0
   },
   {
@@ -440,7 +440,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 168,
+   "postings": 166,
    "matches": 0
   },
   {
@@ -456,7 +456,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 228,
+   "postings": 227,
    "matches": 0
   },
   {
@@ -520,7 +520,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 317,
+   "postings": 320,
    "matches": 0
   },
   {
@@ -544,7 +544,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 79,
+   "postings": 78,
    "matches": 2
   },
   {
@@ -560,7 +560,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 56,
+   "postings": 55,
    "matches": 0
   },
   {
@@ -632,7 +632,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 64,
+   "postings": 63,
    "matches": 0
   },
   {
@@ -680,7 +680,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 455,
+   "postings": 453,
    "matches": 0
   },
   {
@@ -704,15 +704,15 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 331,
-   "matches": 2
+   "postings": 332,
+   "matches": 3
   },
   {
    "name": "OpenAI",
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 906,
+   "postings": 905,
    "matches": 0
   },
   {
@@ -728,7 +728,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 188,
+   "postings": 189,
    "matches": 0
   },
   {
@@ -744,7 +744,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 129,
+   "postings": 128,
    "matches": 0
   },
   {
@@ -776,7 +776,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 6,
+   "postings": 5,
    "matches": 0
   },
   {
@@ -800,7 +800,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 24,
+   "postings": 23,
    "matches": 0
   },
   {
@@ -832,7 +832,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 215,
+   "postings": 214,
    "matches": 0
   },
   {
@@ -864,7 +864,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 312,
+   "postings": 308,
    "matches": 0
   },
   {
@@ -936,7 +936,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 741,
+   "postings": 738,
    "matches": 0
   },
   {
@@ -960,7 +960,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 55,
+   "postings": 53,
    "matches": 0
   },
   {
@@ -1024,7 +1024,7 @@
    "ats": "smartrecruiters",
    "ok": true,
    "error": "",
-   "postings": 172,
+   "postings": 174,
    "matches": 0
   },
   {
@@ -1080,7 +1080,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 344,
+   "postings": 340,
    "matches": 1
   }
  ],
@@ -1097,7 +1097,7 @@
    "level": "unspecified",
    "posted_at": "2026-11-06T09:00:38+00:00",
    "first_seen": "2026-12-16T19:32:43+00:00",
-   "last_seen": "2026-12-20T07:58:47+00:00",
+   "last_seen": "2026-12-21T06:50:54+00:00",
    "active": true,
    "baseline": true
   },
@@ -1113,7 +1113,7 @@
    "level": "unspecified",
    "posted_at": "2026-11-04T06:49:20.650Z",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-20T07:58:47+00:00",
+   "last_seen": "2026-12-21T06:50:54+00:00",
    "active": true,
    "baseline": true
   },
@@ -1129,7 +1129,7 @@
    "level": "senior",
    "posted_at": "2026-11-29T23:51:32-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-20T07:58:47+00:00",
+   "last_seen": "2026-12-21T06:50:54+00:00",
    "active": true,
    "baseline": true
   },
@@ -1145,7 +1145,7 @@
    "level": "lead",
    "posted_at": "2026-08-17T06:08:48+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-20T07:58:47+00:00",
+   "last_seen": "2026-12-21T06:50:54+00:00",
    "active": true,
    "baseline": true
   },
@@ -1161,7 +1161,7 @@
    "level": "senior",
    "posted_at": "2026-10-07T05:56:59+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-20T07:58:47+00:00",
+   "last_seen": "2026-12-21T06:50:54+00:00",
    "active": true,
    "baseline": true
   },
@@ -1177,7 +1177,7 @@
    "level": "lead",
    "posted_at": "2026-10-06T15:38:32+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-20T07:58:47+00:00",
+   "last_seen": "2026-12-21T06:50:54+00:00",
    "active": true,
    "baseline": true
   },
@@ -1193,7 +1193,7 @@
    "level": "senior",
    "posted_at": "2026-10-06T15:33:32+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-20T07:58:47+00:00",
+   "last_seen": "2026-12-21T06:50:54+00:00",
    "active": true,
    "baseline": true
   },
@@ -1209,7 +1209,7 @@
    "level": "unspecified",
    "posted_at": "2026-09-02T13:29:30-04:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-20T07:58:47+00:00",
+   "last_seen": "2026-12-21T06:50:54+00:00",
    "active": true,
    "baseline": true
   },
@@ -1225,7 +1225,7 @@
    "level": "senior",
    "posted_at": "2026-12-15T09:23:34-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-20T07:58:47+00:00",
+   "last_seen": "2026-12-21T06:50:54+00:00",
    "active": true,
    "baseline": true
   },
@@ -1241,7 +1241,7 @@
    "level": "staff",
    "posted_at": "2026-11-04T04:34:09-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-20T07:58:47+00:00",
+   "last_seen": "2026-12-21T06:50:54+00:00",
    "active": true,
    "baseline": true
   },
@@ -1257,7 +1257,7 @@
    "level": "unspecified",
    "posted_at": "2026-05-19T03:45:42.145+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-20T07:58:47+00:00",
+   "last_seen": "2026-12-21T06:50:54+00:00",
    "active": true,
    "baseline": true
   },
@@ -1273,7 +1273,7 @@
    "level": "principal",
    "posted_at": "2026-12-01T08:29:28-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-20T07:58:47+00:00",
+   "last_seen": "2026-12-21T06:50:54+00:00",
    "active": true,
    "baseline": true
   },
@@ -1289,7 +1289,7 @@
    "level": "mid",
    "posted_at": "2026-12-03T05:16:13-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-20T07:58:47+00:00",
+   "last_seen": "2026-12-21T06:50:54+00:00",
    "active": true,
    "baseline": true
   },
@@ -1305,7 +1305,23 @@
    "level": "senior",
    "posted_at": "2026-11-02T23:02:02-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-20T07:58:47+00:00",
+   "last_seen": "2026-12-21T06:50:54+00:00",
+   "active": true,
+   "baseline": true
+  },
+  {
+   "uid": "greenhouse:okta:8022979",
+   "company": "Okta",
+   "ats": "greenhouse",
+   "title": "Senior Product Designer",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022979",
+   "location": "Bengaluru",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "senior",
+   "posted_at": "2026-11-18T01:27:01-05:00",
+   "first_seen": "2026-12-16T19:26:23+00:00",
+   "last_seen": "2026-12-21T06:50:54+00:00",
    "active": true,
    "baseline": true
   },
@@ -1325,25 +1341,8 @@
    "active": false,
    "baseline": true,
    "closed_at": "2026-12-18T18:58:01+00:00"
-  },
-  {
-   "uid": "greenhouse:okta:8022979",
-   "company": "Okta",
-   "ats": "greenhouse",
-   "title": "Senior Product Designer",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022979",
-   "location": "Bengaluru",
-   "workplace": "",
-   "region": "bangalore",
-   "level": "senior",
-   "posted_at": "2026-11-18T01:27:01-05:00",
-   "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-16T19:35:38+00:00",
-   "active": false,
-   "baseline": true,
-   "closed_at": "2026-12-18T14:13:05+00:00"
   }
  ],
- "last_scan_seconds": 9.8,
+ "last_scan_seconds": 9.2,
  "alert_errors": []
 }
