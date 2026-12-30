@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:37:24+00:00",
+ "generated_at": "2026-12-30T15:09:23+00:00",
  "scanned": {
   "greenhouse:affirm": "2026-12-16T19:26:23+00:00",
   "greenhouse:agoda": "2026-12-16T19:26:23+00:00",
@@ -144,7 +144,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 197,
+   "postings": 199,
    "matches": 0
   },
   {
@@ -152,7 +152,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 292,
+   "postings": 286,
    "matches": 0
   },
   {
@@ -160,7 +160,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 198,
+   "postings": 197,
    "matches": 0
   },
   {
@@ -176,7 +176,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 519,
+   "postings": 518,
    "matches": 0
   },
   {
@@ -192,7 +192,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 49,
+   "postings": 50,
    "matches": 0
   },
   {
@@ -200,7 +200,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 737,
+   "postings": 735,
    "matches": 0
   },
   {
@@ -264,7 +264,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 254,
+   "postings": 245,
    "matches": 0
   },
   {
@@ -288,7 +288,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 536,
+   "postings": 535,
    "matches": 0
   },
   {
@@ -328,7 +328,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 695,
+   "postings": 685,
    "matches": 0
   },
   {
@@ -336,7 +336,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 375,
+   "postings": 373,
    "matches": 0
   },
   {
@@ -368,7 +368,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 84,
+   "postings": 87,
    "matches": 0
   },
   {
@@ -392,7 +392,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 311,
+   "postings": 296,
    "matches": 0
   },
   {
@@ -400,7 +400,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 65,
+   "postings": 67,
    "matches": 0
   },
   {
@@ -488,7 +488,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 8,
+   "postings": 9,
    "matches": 0
   },
   {
@@ -496,7 +496,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 85,
+   "postings": 86,
    "matches": 0
   },
   {
@@ -512,7 +512,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 59,
+   "postings": 56,
    "matches": 0
   },
   {
@@ -520,7 +520,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 324,
+   "postings": 321,
    "matches": 0
   },
   {
@@ -552,7 +552,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 31,
+   "postings": 33,
    "matches": 0
   },
   {
@@ -576,7 +576,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 171,
+   "postings": 187,
    "matches": 0
   },
   {
@@ -592,7 +592,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 111,
+   "postings": 109,
    "matches": 0
   },
   {
@@ -624,7 +624,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 149,
+   "postings": 155,
    "matches": 0
   },
   {
@@ -632,7 +632,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 62,
+   "postings": 61,
    "matches": 0
   },
   {
@@ -680,7 +680,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 433,
+   "postings": 430,
    "matches": 0
   },
   {
@@ -704,7 +704,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 308,
+   "postings": 307,
    "matches": 2
   },
   {
@@ -712,7 +712,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 874,
+   "postings": 875,
    "matches": 0
   },
   {
@@ -752,7 +752,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 126,
+   "postings": 123,
    "matches": 0
   },
   {
@@ -792,7 +792,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 178,
+   "postings": 176,
    "matches": 0
   },
   {
@@ -800,8 +800,8 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 25,
-   "matches": 1
+   "postings": 18,
+   "matches": 0
   },
   {
    "name": "Reddit",
@@ -832,7 +832,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 214,
+   "postings": 219,
    "matches": 0
   },
   {
@@ -840,7 +840,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 233,
+   "postings": 234,
    "matches": 0
   },
   {
@@ -864,7 +864,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 317,
+   "postings": 313,
    "matches": 0
   },
   {
@@ -872,7 +872,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 47,
+   "postings": 48,
    "matches": 1
   },
   {
@@ -896,7 +896,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 80,
+   "postings": 78,
    "matches": 2
   },
   {
@@ -904,7 +904,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 75,
+   "postings": 78,
    "matches": 0
   },
   {
@@ -960,7 +960,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 43,
+   "postings": 44,
    "matches": 0
   },
   {
@@ -968,7 +968,7 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 299,
+   "postings": 294,
    "matches": 0
   },
   {
@@ -976,7 +976,7 @@
    "ats": "lever",
    "ok": true,
    "error": "",
-   "postings": 11,
+   "postings": 10,
    "matches": 0
   },
   {
@@ -1000,7 +1000,7 @@
    "ats": "smartrecruiters",
    "ok": true,
    "error": "",
-   "postings": 105,
+   "postings": 104,
    "matches": 0
   },
   {
@@ -1056,7 +1056,7 @@
    "ats": "ashby",
    "ok": true,
    "error": "",
-   "postings": 2,
+   "postings": 1,
    "matches": 0
   },
   {
@@ -1080,27 +1080,11 @@
    "ats": "greenhouse",
    "ok": true,
    "error": "",
-   "postings": 307,
+   "postings": 312,
    "matches": 1
   }
  ],
  "jobs": [
-  {
-   "uid": "greenhouse:razorpaysoftwareprivatelimited:4757185005",
-   "company": "Razorpay",
-   "ats": "greenhouse",
-   "title": "Product Designer II",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757185005",
-   "location": "Bengaluru",
-   "workplace": "",
-   "region": "bangalore",
-   "level": "mid",
-   "posted_at": "2026-11-23T09:10:48-05:00",
-   "first_seen": "2026-12-22T10:59:01+00:00",
-   "last_seen": "2026-12-29T11:37:24+00:00",
-   "active": true,
-   "baseline": true
-  },
   {
    "uid": "ashby:supabase:5fba74d3-460a-49e5-86cf-d566599bc631",
    "company": "Supabase",
@@ -1113,7 +1097,7 @@
    "level": "senior",
    "posted_at": "2026-12-21T17:28:47.079+00:00",
    "first_seen": "2026-12-21T23:09:26+00:00",
-   "last_seen": "2026-12-29T11:37:24+00:00",
+   "last_seen": "2026-12-30T15:09:23+00:00",
    "active": true,
    "baseline": false
   },
@@ -1129,7 +1113,7 @@
    "level": "senior",
    "posted_at": "2026-11-29T23:51:32-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-29T11:37:24+00:00",
+   "last_seen": "2026-12-30T15:09:23+00:00",
    "active": true,
    "baseline": true
   },
@@ -1145,7 +1129,7 @@
    "level": "lead",
    "posted_at": "2026-08-17T06:08:48+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-29T11:37:24+00:00",
+   "last_seen": "2026-12-30T15:09:23+00:00",
    "active": true,
    "baseline": true
   },
@@ -1161,7 +1145,7 @@
    "level": "senior",
    "posted_at": "2026-10-07T05:56:59+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-29T11:37:24+00:00",
+   "last_seen": "2026-12-30T15:09:23+00:00",
    "active": true,
    "baseline": true
   },
@@ -1177,7 +1161,7 @@
    "level": "lead",
    "posted_at": "2026-10-06T15:38:32+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-29T11:37:24+00:00",
+   "last_seen": "2026-12-30T15:09:23+00:00",
    "active": true,
    "baseline": true
   },
@@ -1193,7 +1177,7 @@
    "level": "unspecified",
    "posted_at": "2026-09-02T13:29:30-04:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-29T11:37:24+00:00",
+   "last_seen": "2026-12-30T15:09:23+00:00",
    "active": true,
    "baseline": true
   },
@@ -1209,7 +1193,7 @@
    "level": "staff",
    "posted_at": "2026-11-04T04:34:09-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-29T11:37:24+00:00",
+   "last_seen": "2026-12-30T15:09:23+00:00",
    "active": true,
    "baseline": true
   },
@@ -1225,7 +1209,7 @@
    "level": "unspecified",
    "posted_at": "2026-05-19T03:45:42.145+00:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-29T11:37:24+00:00",
+   "last_seen": "2026-12-30T15:09:23+00:00",
    "active": true,
    "baseline": true
   },
@@ -1241,7 +1225,7 @@
    "level": "principal",
    "posted_at": "2026-12-01T08:29:28-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-29T11:37:24+00:00",
+   "last_seen": "2026-12-30T15:09:23+00:00",
    "active": true,
    "baseline": true
   },
@@ -1257,7 +1241,7 @@
    "level": "mid",
    "posted_at": "2026-12-03T05:16:13-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-29T11:37:24+00:00",
+   "last_seen": "2026-12-30T15:09:23+00:00",
    "active": true,
    "baseline": true
   },
@@ -1273,7 +1257,7 @@
    "level": "senior",
    "posted_at": "2026-11-02T23:02:02-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-29T11:37:24+00:00",
+   "last_seen": "2026-12-30T15:09:23+00:00",
    "active": true,
    "baseline": true
   },
@@ -1289,9 +1273,26 @@
    "level": "senior",
    "posted_at": "2026-11-18T01:27:01-05:00",
    "first_seen": "2026-12-16T19:26:23+00:00",
-   "last_seen": "2026-12-29T11:37:24+00:00",
+   "last_seen": "2026-12-30T15:09:23+00:00",
    "active": true,
    "baseline": true
+  },
+  {
+   "uid": "greenhouse:razorpaysoftwareprivatelimited:4757185005",
+   "company": "Razorpay",
+   "ats": "greenhouse",
+   "title": "Product Designer II",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757185005",
+   "location": "Bengaluru",
+   "workplace": "",
+   "region": "bangalore",
+   "level": "mid",
+   "posted_at": "2026-11-23T09:10:48-05:00",
+   "first_seen": "2026-12-22T10:59:01+00:00",
+   "last_seen": "2026-12-29T11:37:24+00:00",
+   "active": false,
+   "baseline": true,
+   "closed_at": "2026-12-30T15:09:23+00:00"
   },
   {
    "uid": "lever:cred:70783f5e-1264-4149-b165-bd3b72854da8",
@@ -1379,6 +1380,6 @@
    "closed_at": "2026-12-18T18:58:01+00:00"
   }
  ],
- "last_scan_seconds": 9.5,
+ "last_scan_seconds": 18.7,
  "alert_errors": []
 }
